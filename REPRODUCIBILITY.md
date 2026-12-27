@@ -3,9 +3,11 @@
 ## Scope and environment
 
 The submitted output tables and figures are the original paper-vintage files,
-not replacements from the cross-platform validation. The 170 retained output
-files and every included raw and processed data file were checked byte-for-byte
-against the supplied project archive. The Mac virtual environment, obsolete
+not replacements from the cross-platform validation. The 170 retained output files and all raw and processed data observations
+were checked byte-for-byte against the supplied project archive. A subsequent
+redownload on 27 December 2026 changed only the retrieval timestamps in the
+FRED download manifest; all eight source CSV files, the expanded data, the
+processed data and the empirical outputs remained identical. The Mac virtual environment, obsolete
 Stage 10 v1, duplicate review archives, caches and Finder metadata were removed.
 No empirical specification, target definition or model-selection grid was changed.
 
@@ -77,4 +79,9 @@ requirements-original.txt; their cross-platform installation has not been tested
 For exact report replication, compare re-estimated tables with the archived
 ones before changing the paper; library version differences may affect estimates.
 
-The GitHub repository has been published and includes the research paper, source code, archived data, empirical outputs and presentation recording.
+The GitHub repository was published on 27 December 2026 and includes the paper,
+source code, archived data, empirical outputs and presentation recording. The
+portable Python 3.12 environment was independently tested on Linux; its
+installation in Nuvolos, macOS and Windows has not been independently verified.
+The original empirical analysis was conducted on a MacBook Air using Python
+3.14. The project has no Mac-specific required paths or executables.

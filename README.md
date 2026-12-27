@@ -13,7 +13,7 @@ from 1990; industrial-production volatility is the secondary prediction exercise
 ## Project deliverables
 
 - [Research paper (PDF)](report/ADA_macroeconomic_regimes_paper.pdf)
-- [Presentation recording / viewing link](video/README.md)
+- [Presentation recording (MP4)](video/video.mp4)
 - [Editable SIAM LaTeX source and report assets](report/)
 - [Data sources and documentation](data/README.md)
 - [AI assistance declaration](AI_USAGE.md)
@@ -68,8 +68,9 @@ The original software versions, including scikit-learn 1.10.0, are recorded in
 reproduction checks were conducted on Linux using Python 3.12.16 and the
 portable package versions in [requirements.txt](requirements.txt).
 The scope, numerical comparisons and limitations of these checks are documented
-in [REPRODUCIBILITY.md](REPRODUCIBILITY.md); a complete uninterrupted run in
-Nuvolos has not been independently verified.
+in [REPRODUCIBILITY.md](REPRODUCIBILITY.md). A single uninterrupted run of all
+stages in the portable environment has not been independently verified, nor
+has the portable environment been tested in Nuvolos.
 Different numerical-library versions can change tiny floating-point values,
 cluster label order, and potentially estimation results; see REPRODUCIBILITY.md
 for the actual comparison. To match the original environment, try
