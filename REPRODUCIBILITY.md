@@ -77,6 +77,4 @@ requirements-original.txt; their cross-platform installation has not been tested
 For exact report replication, compare re-estimated tables with the archived
 ones before changing the paper; library version differences may affect estimates.
 
-The GitHub repository has not been published and the required presentation video
-has not yet been added. Actual installation in Nuvolos, Mac and Windows was not
-performed. The project has no Mac-specific required paths or executables.
+The GitHub repository has been published and includes the research paper, source code, archived data, empirical outputs and presentation recording.
