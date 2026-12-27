@@ -1,0 +1,39 @@
+{
+  "stage10_predictions_sha256": "21dae3554a326dd78adf37340648df8d0deac67820bace9ff88e3057d2ca35c6",
+  "stage11_predictions_sha256": "a5dc9747347e398ba63e50e9a526ee81375b84d05e7a72b1fafccba91a98b19b",
+  "underlying_input_sha256": "8570bc2245dcadf5e59cecdb8a8d23bc1c5384a2820349309a28105f3c21dabe",
+  "paired_forecast_samples_verified": true,
+  "refitted_models": false,
+  "replications": 5000,
+  "seed": 42,
+  "primary_block_months": {
+    "6": 12,
+    "12": 24
+  },
+  "sensitivity_block_months": [
+    6,
+    12,
+    24,
+    36
+  ],
+  "bootstrap": "Circular moving-block resampling of paired monthly forecast losses; equal marginal weights, 95% percentile intervals. Conditional on supplied forecast paths; resampling does not retrain models.",
+  "hac": "Newey-West/Bartlett long-run variance; asymptotic normal 95% sensitivity intervals at h-1 and 2h-1 lags. Not a formal Diebold-Mariano test.",
+  "gain_definition": "Baseline loss minus alternative loss. Positive gain favors alternative.",
+  "coded_onset_windows": [
+    "1990-08",
+    "2001-04",
+    "2008-01",
+    "2020-03"
+  ],
+  "episode_sensitivity": "Remove only positive target origins belonging to one coded onset warning window; keep all other dates and existing forecasts (no retraining). 1990 12m window is left-censored.",
+  "calibration": "Fixed probability bins on existing Stage 11 forecasts. Sparse positive counts; descriptive.",
+  "limitations": [
+    "Only four separate recession warning windows; forecast labels overlap.",
+    "Block bootstrap and HAC rely on approximate dependence/stability assumptions; structural breaks and rare events weaken inference.",
+    "All intervals are marginal, exploratory and not adjusted for multiple comparisons.",
+    "Feature/model selection was informed by prior results; no untouched confirmatory set.",
+    "Latest-vintage inputs and retrospective labels; not true real-time.",
+    "No new model estimation or data download; this stage does not verify data-source permissions."
+  ],
+  "seconds": 1.6
+}

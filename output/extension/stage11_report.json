@@ -1,0 +1,66 @@
+{
+  "smoke_test": false,
+  "input_sha256": "8570bc2245dcadf5e59cecdb8a8d23bc1c5384a2820349309a28105f3c21dabe",
+  "stage10_dependency": "10_extended_model_comparison_v2.py",
+  "stage10_script_sha256": "1d40e1595756e203531445d53ae2bfa131b8e1365e11a65344aa4c8a0fbe2c33",
+  "sklearn_version": "1.10.0",
+  "feature_sets": {
+    "original_5": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread"
+    ],
+    "momentum_8": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread",
+      "unemployment_change_3m",
+      "fed_funds_change_3m",
+      "ip_growth_3m_ann"
+    ],
+    "macro_financial_10": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread",
+      "unemployment_change_3m",
+      "fed_funds_change_3m",
+      "ip_growth_3m_ann",
+      "payroll_growth_yoy",
+      "nfci"
+    ]
+  },
+  "primary_comparison": "gmm_dynamic vs gmm_only, momentum_8 emphasized after Stage 10; both horizons and all three sets reported",
+  "target": "Any recession onset in t+1,...,t+h; all origins",
+  "forecast_counts": {
+    "6": 426,
+    "12": 420
+  },
+  "predictor_lag_months": 1,
+  "probability_change_lags_months": [
+    1,
+    3
+  ],
+  "fixed_GMM_clusters": 4,
+  "pca_variance_threshold": 0.8,
+  "fixed_logistic_C": 1,
+  "duration_cap_months": 12,
+  "matched_labelled_training_and_evaluation": true,
+  "chronological_checks_passed": true,
+  "design": "At every origin t, estimate scaler, PCA and GMM from common lagged rows strictly before t; compute q(t), q(t-1), q(t-3) under that same fitted GMM. Compute changes on full calendar; all model training rows require three consecutive previous complete origins. Raw momentum comparator uses changes in standardized raw macro variables; no across-refit component labels.",
+  "reference": "Stage 10 aligned evaluation dates only; Stage 10 labelled training rows can differ, so use Stage 11 static models for incremental comparisons.",
+  "limitations": [
+    "Latest-vintage inputs and retrospective recession labels: pseudo-out-of-sample, not real-time.",
+    "Overlapping forecast windows and only a few independent recession episodes.",
+    "Exploratory extension after earlier results; no untouched confirmatory sample.",
+    "Posterior probabilities reflect fitted GMM components, not recession probabilities until logistic mapping.",
+    "Duration is capped at 12 and resets at gaps; current features use a one-month release-lag approximation.",
+    "Stage 11 does not independently verify data-use clearance."
+  ],
+  "seconds": 129.3
+}

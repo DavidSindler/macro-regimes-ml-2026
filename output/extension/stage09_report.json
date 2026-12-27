@@ -1,0 +1,77 @@
+{
+  "analysis_start": "1970-01-01",
+  "analysis_end": "2025-12-01",
+  "calendar_months": 672,
+  "available_new_sources": [
+    "payroll",
+    "nfci"
+  ],
+  "unavailable_new_sources": [
+    "housing_starts",
+    "building_permits",
+    "initial_claims"
+  ],
+  "original_complete_months": 671,
+  "derived_complete_months": 671,
+  "full_complete_months": 0,
+  "first_full_complete": null,
+  "last_full_complete": null,
+  "full_group_has_observations": false,
+  "full_group_approval": "Not used in the paper: three originally intended series are unavailable.",
+  "features_by_group": {
+    "original_5": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread"
+    ],
+    "original_plus_momentum_8": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread",
+      "unemployment_change_3m",
+      "fed_funds_change_3m",
+      "ip_growth_3m_ann"
+    ],
+    "labor_housing_11": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread",
+      "unemployment_change_3m",
+      "fed_funds_change_3m",
+      "ip_growth_3m_ann",
+      "payroll_growth_yoy",
+      "housing_starts_growth_yoy",
+      "building_permits_growth_yoy"
+    ],
+    "full_macro_financial_13": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread",
+      "unemployment_change_3m",
+      "fed_funds_change_3m",
+      "ip_growth_3m_ann",
+      "payroll_growth_yoy",
+      "housing_starts_growth_yoy",
+      "building_permits_growth_yoy",
+      "initial_claims_growth_yoy",
+      "nfci"
+    ]
+  },
+  "pre_1970": "Additional source levels collected back as far as available, but baseline panel remains 1970\u20132025. A 1955 baseline requires separate re-acquisition of all original series.",
+  "limitations": [
+    "Latest-vintage observations, not historical releases.",
+    "Weekly averages require all scheduled week-ending observations.",
+    "New features not imputed or scaled; no predictive model fitted.",
+    "Monthly label coverage does not establish eligible forecast origins; apply conservative lags at modelling stage.",
+    "NFCI is an estimated historical index with revisions and changing information set.",
+    "Real-rate proxy is an ex-post approximation, excluded from main feature group."
+  ]
+}

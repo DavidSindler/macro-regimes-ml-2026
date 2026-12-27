@@ -1,0 +1,2 @@
+# Optional dependency for a live Stage 00 refresh; not needed to reproduce frozen data.
+requests>=2.31,<3

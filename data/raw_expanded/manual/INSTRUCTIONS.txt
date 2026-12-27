@@ -1,0 +1,43 @@
+
+STAGE 09: DATA COLLECTION INSTRUCTIONS
+=====================================
+Run: python scripts/09_expanded_data.py
+Existing data/processed/macro_monthly.csv and monthly_raw.csv are read-only.
+
+Automatically attempted: BLS total nonfarm payroll (unregistered BLS API, optional
+BLS_API_KEY environment variable); Chicago Fed NFCI direct CSV.
+Census API now requires a key: optionally set CENSUS_API_KEY in your terminal,
+then rerun. Free key: https://api.census.gov/data/key_signup.html
+No keys are stored in the repository. Housing sources:
+https://www.census.gov/construction/nrc/data/series.html
+Use total U.S., monthly, seasonally adjusted annual rates (NOT annual totals,
+NOT single family, NOT unadjusted). If API is unavailable, download official
+Housing Units Started and Housing Units Authorized in Permit-Issuing Places
+workbooks and convert the total U.S. SAAR series to date,value CSVs.
+
+Initial claims: open https://oui.doleta.gov/unemploy/claims.asp,
+select National, 1967–2025 (or split periods if the site limits downloads),
+Spreadsheet. Keep the date of the week ending Saturday and seasonally adjusted
+initial claims (not continuing claims, not 4-week moving average, not NSA).
+Convert to date,value CSV. Retain the original downloads privately and cite them.
+
+Place manual date,value files in data/raw_expanded/manual/:
+  payroll.csv          (monthly month-start dates, thousands SA)
+  housing_starts.csv   (monthly month-start dates, thousands SAAR)
+  building_permits.csv (monthly month-start dates, thousands SAAR)
+  initial_claims.csv   (weekly week-ending Saturday, number of persons SA)
+  nfci.csv             (weekly week-ending Friday, NFCI index, not ANFCI)
+Example header: date,value
+Dates must be YYYY-MM-DD or YYYY-MM for MONTHLY series. Weekly dates must be
+YYYY-MM-DD and the correct week-ending weekday.
+Do not place FRED exports in the manual directory. Use ORIGINAL provider data.
+For each manual file, keep original source workbook/API export and retrieval date;
+the script records the supplied normalized file's hash and import date, not the
+original download date. Document actual retrieval dates in the paper.
+
+Manual files have priority over previously downloaded series. Successful automatic
+downloads are frozen in data/raw_expanded/snapshots and reused; do not delete or
+overwrite them just to obtain a different vintage. --offline disables network.
+Output remains useful when some providers are unavailable; missing sources are
+reported and missing observations stay missing. Do NOT proceed with the full
+13-variable model until coverage and source permissions are reviewed.

@@ -1,0 +1,85 @@
+{
+  "smoke_test": false,
+  "input_sha256": "8570bc2245dcadf5e59cecdb8a8d23bc1c5384a2820349309a28105f3c21dabe",
+  "stage11_predictions_sha256": "a5dc9747347e398ba63e50e9a526ee81375b84d05e7a72b1fafccba91a98b19b",
+  "sklearn_version": "1.10.0",
+  "forecast_counts": {
+    "6": 426,
+    "12": 420
+  },
+  "primary_design": "expanding_k4",
+  "sensitivity_designs": {
+    "expanding_k4": [
+      null,
+      4
+    ],
+    "rolling20_k4": [
+      240,
+      4
+    ],
+    "expanding_k3": [
+      null,
+      3
+    ],
+    "expanding_k5": [
+      null,
+      5
+    ]
+  },
+  "primary_comparison": "yield_policy_gmm vs yield_policy, both horizons. Dynamic and momentum-augmented comparisons are secondary.",
+  "benchmark_motivation": "Wright (2006), The Yield Curve and Predicting Recessions, FEDS 2006-07. Logistic onset-target application, not an exact probit replication.",
+  "term_spread_definition": "GS10 minus TB3MS (Stage 01), percentage points",
+  "benchmark_variables": [
+    "yield_spread",
+    "fed_funds_rate"
+  ],
+  "stronger_momentum_benchmark": [
+    "yield_spread",
+    "fed_funds_rate",
+    "fed_funds_change_3m",
+    "unemployment_change_3m",
+    "ip_growth_3m_ann"
+  ],
+  "nonpolicy_regime_features": [
+    "inflation_yoy",
+    "unemployment",
+    "industrial_production_yoy",
+    "unemployment_change_3m",
+    "ip_growth_3m_ann"
+  ],
+  "raw_macro_comparator": [
+    "inflation_yoy",
+    "unemployment",
+    "industrial_production_yoy",
+    "fed_funds_rate",
+    "yield_spread",
+    "unemployment_change_3m",
+    "fed_funds_change_3m",
+    "ip_growth_3m_ann"
+  ],
+  "matching": "All Stage 11 evaluation origins retained; common complete-ten-input mask plus 3 consecutive prior complete lagged origins; all specifications within each scenario use identical labelled training rows.",
+  "regime_construction": "StandardScaler/PCA (80% variance)/diagonal GMM fit on strictly past lagged observations inside chosen window. Posterior differences computed under same fitted GMM over full calendar, avoiding label-switching across forecast origins.",
+  "predictor_lag_months": 1,
+  "target": "Any coded recession onset in months t+1,...,t+h; all origins",
+  "training_labels": "Full forward target window finishes no later than t-1; rolling training rows also need all dynamic inputs inside 240-month estimation window.",
+  "fixed_logistic_C": 1,
+  "fixed_pca_variance": 0.8,
+  "regime_change_lags": [
+    1,
+    3
+  ],
+  "bootstrap": "Paired circular-block resampling of existing monthly losses; no refit. 95% marginal percentile intervals, sensitivity 6/12/24/36 months, primary 2*h.",
+  "bootstrap_replications": 5000,
+  "chronological_checks_passed": true,
+  "limitations": [
+    "Latest-vintage inputs and retrospective NBER-coded onset labels, not fully real-time.",
+    "Overlapping horizons, only four independent post-1990 onset episodes, approximate block-bootstrap inference.",
+    "Exploratory extension informed by previous results, not an untouched confirmatory test; intervals not multiple-comparison adjusted.",
+    "The regime inputs exclude direct rate variables but remain economically correlated with them; no causal or statistical independence claim.",
+    "The momentum benchmark and GMM share unemployment/IP momentum inputs: incremental value means nonlinear representation beyond those raw predictors, not new independent observations.",
+    "Rolling-window and cluster-count sensitivities are fixed, not selected on observed forecast scores.",
+    "Stage 11 reference uses its own training specification; primary incremental tests are always within Stage 14 scenario.",
+    "User is responsible for data-provider permissions; this script does not independently verify them."
+  ],
+  "seconds": 125.7
+}

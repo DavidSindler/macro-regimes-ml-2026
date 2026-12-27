@@ -1,0 +1,39 @@
+{
+  "complete_rows": 671,
+  "pca_components": 3,
+  "candidates": [
+    {
+      "model": "gmm_pca_k6",
+      "criterion": "bic",
+      "k": 6,
+      "min_cluster_size": 54,
+      "silhouette": 0.2212431741288009,
+      "seed_ari": 0.6488304231866286
+    },
+    {
+      "model": "gmm_raw_k6",
+      "criterion": "bic",
+      "k": 6,
+      "min_cluster_size": 43,
+      "silhouette": 0.16375472053568688,
+      "seed_ari": 1.0
+    },
+    {
+      "model": "kmeans_pca_k6",
+      "criterion": "silhouette",
+      "k": 6,
+      "min_cluster_size": 22,
+      "silhouette": 0.36081679683721185,
+      "seed_ari": 1.0
+    },
+    {
+      "model": "kmeans_raw_k6",
+      "criterion": "silhouette",
+      "k": 6,
+      "min_cluster_size": 19,
+      "silhouette": 0.2977705510003346,
+      "seed_ari": 0.9907128539193236
+    }
+  ],
+  "note": "Provisional candidates only. BIC comparisons within the same feature space; silhouette is geometry-dependent. Recession status used only for descriptive profiles, never fitting. Full-sample fits not for forecasts."
+}

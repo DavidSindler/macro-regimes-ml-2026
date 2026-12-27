@@ -1,0 +1,82 @@
+{
+  "months": 672,
+  "complete_feature_months": 671,
+  "missing_feature_dates": {
+    "inflation_yoy": [
+      "2025-10-01"
+    ],
+    "unemployment": [
+      "2025-10-01"
+    ],
+    "industrial_production_yoy": [],
+    "fed_funds_rate": [],
+    "yield_spread": []
+  },
+  "recession_months": 85,
+  "onset_dates": [
+    "1970-01-01",
+    "1973-12-01",
+    "1980-02-01",
+    "1981-08-01",
+    "1990-08-01",
+    "2001-04-01",
+    "2008-01-01",
+    "2020-03-01"
+  ],
+  "targets": [
+    {
+      "horizon_months": 6,
+      "eligible": 581,
+      "positive": 42,
+      "negative": 539,
+      "positive_share": 0.07228915662650602
+    },
+    {
+      "horizon_months": 12,
+      "eligible": 575,
+      "positive": 84,
+      "negative": 491,
+      "positive_share": 0.14608695652173914
+    }
+  ],
+  "correlations": {
+    "inflation_yoy": {
+      "inflation_yoy": 1.0,
+      "unemployment": 0.057148219911504046,
+      "industrial_production_yoy": -0.012551178199366774,
+      "fed_funds_rate": 0.6968010215019633,
+      "yield_spread": -0.34517812269020015
+    },
+    "unemployment": {
+      "inflation_yoy": 0.057148219911504046,
+      "unemployment": 1.0,
+      "industrial_production_yoy": -0.23213086948187536,
+      "fed_funds_rate": 0.07460719976993917,
+      "yield_spread": 0.5252374469122146
+    },
+    "industrial_production_yoy": {
+      "inflation_yoy": -0.012551178199366774,
+      "unemployment": -0.23213086948187536,
+      "industrial_production_yoy": 1.0,
+      "fed_funds_rate": 0.1018451824455469,
+      "yield_spread": 0.02388763626556921
+    },
+    "fed_funds_rate": {
+      "inflation_yoy": 0.6968010215019633,
+      "unemployment": 0.07460719976993917,
+      "industrial_production_yoy": 0.1018451824455469,
+      "fed_funds_rate": 1.0,
+      "yield_spread": -0.386807143809639
+    },
+    "yield_spread": {
+      "inflation_yoy": -0.34517812269020015,
+      "unemployment": 0.5252374469122146,
+      "industrial_production_yoy": 0.02388763626556921,
+      "fed_funds_rate": -0.386807143809639,
+      "yield_spread": 1.0
+    }
+  },
+  "main_spread": "GS10 minus TB3MS",
+  "alternative_spread_complete_months": 595,
+  "note": "Full-sample descriptive analysis only; no model fitting or imputation."
+}

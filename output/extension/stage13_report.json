@@ -1,0 +1,33 @@
+{
+  "stage10_predictions_sha256": "21dae3554a326dd78adf37340648df8d0deac67820bace9ff88e3057d2ca35c6",
+  "stage11_predictions_sha256": "a5dc9747347e398ba63e50e9a526ee81375b84d05e7a72b1fafccba91a98b19b",
+  "stage12_input_sha256": "8570bc2245dcadf5e59cecdb8a8d23bc1c5384a2820349309a28105f3c21dabe",
+  "matched_samples_verified": true,
+  "main_feature_set": "momentum_8",
+  "thresholds": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "illustrative_primary_threshold": 0.2,
+  "onset_definition": "Coded first recession month inferred as month immediately after the final positive target origin in each disjoint warning window. Not necessarily the NBER peak month.",
+  "coded_onsets": [
+    "1990-08",
+    "2001-04",
+    "2008-01",
+    "2020-03"
+  ],
+  "warning_definition": "First forecast origin inside the t+h positive warning window whose probability is at least threshold. Lead measured to coded onset; no threshold optimized. 1990 history is truncated.",
+  "false_alarm_definition": "Origin-month above threshold with no coded recession onset within next h months. Not the number of distinct alarm episodes.",
+  "volatility_target": "Annualized population SD of monthly IP log percentage growth over t+1,...,t+h.",
+  "descriptive_vs_forecast": "Full-sample five-variable six-cluster k-means profiles are descriptive only; Stage 10/11 use four clusters fitted on past lagged inputs (different representations/feature sets).",
+  "limitations": [
+    "Six-month and twelve-month probabilities are different target events.",
+    "No re-estimation, causal claim, or confirmatory threshold selection.",
+    "Only four onset episodes; forecast windows overlap and the 1990 12-month window is left-censored.",
+    "Latest-vintage pseudo-out-of-sample forecasts; historical data revisions and release timing approximations remain.",
+    "Marginal exploratory bootstrap intervals are not multiple-testing adjusted.",
+    "Post-processing existing estimates does not verify original data-use permission."
+  ],
+  "figures": 9
+}

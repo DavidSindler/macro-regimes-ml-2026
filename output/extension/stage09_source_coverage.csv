@@ -1,0 +1,6 @@
+source_series,first_complete_month,last_complete_month,valid_months_1954_2025,valid_months_before_1970
+payroll,1954-01-01,2025-12-01,864,192
+housing_starts,,,0,0
+building_permits,,,0,0
+initial_claims,,,0,0
+nfci,1971-02-01,2025-12-01,659,0

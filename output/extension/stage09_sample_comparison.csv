@@ -1,0 +1,17 @@
+feature_set,n_features,start_requested,calendar_months,complete_months,first_complete,last_complete,recession_onsets_in_complete_months,labelled_months_6m_all,positive_months_6m_all,labelled_months_12m_all,positive_months_12m_all
+original_5,5,1970-01-01,672,671,1970-01-01,2025-12-01,8,666,42,660,84
+original_5,5,1971-01-01,660,659,1971-01-01,2025-12-01,7,654,42,648,84
+original_5,5,1972-01-01,648,647,1972-01-01,2025-12-01,7,642,42,636,84
+original_5,5,1990-01-01,432,431,1990-01-01,2025-12-01,4,426,24,420,43
+original_plus_momentum_8,8,1970-01-01,672,671,1970-01-01,2025-12-01,8,666,42,660,84
+original_plus_momentum_8,8,1971-01-01,660,659,1971-01-01,2025-12-01,7,654,42,648,84
+original_plus_momentum_8,8,1972-01-01,648,647,1972-01-01,2025-12-01,7,642,42,636,84
+original_plus_momentum_8,8,1990-01-01,432,431,1990-01-01,2025-12-01,4,426,24,420,43
+labor_housing_11,11,1970-01-01,672,0,,,0,0,0,0,0
+labor_housing_11,11,1971-01-01,660,0,,,0,0,0,0,0
+labor_housing_11,11,1972-01-01,648,0,,,0,0,0,0,0
+labor_housing_11,11,1990-01-01,432,0,,,0,0,0,0,0
+full_macro_financial_13,13,1970-01-01,672,0,,,0,0,0,0,0
+full_macro_financial_13,13,1971-01-01,660,0,,,0,0,0,0,0
+full_macro_financial_13,13,1972-01-01,648,0,,,0,0,0,0,0
+full_macro_financial_13,13,1990-01-01,432,0,,,0,0,0,0,0

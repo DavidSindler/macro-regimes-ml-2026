@@ -1,0 +1,22 @@
+\begin{table}[tbp]
+\caption{Incremental forecasting exercise: rate variables outside the regime representation.}
+\label{tab:incremental}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Model & BS (6) & AUC (6) & BS (12) & AUC (12) \\
+\midrule
+Historical frequency & 0.0542 & 0.3201 & 0.0972 & 0.2929 \\
+Yield only & 0.0589 & 0.8159 & 0.0949 & 0.8796 \\
+Yield + policy rate & 0.0610 & 0.7970 & 0.0992 & 0.8585 \\
+Nonpolicy GMM only & 0.0547 & 0.4277 & 0.0970 & 0.4658 \\
+Yield + policy + GMM & 0.0630 & 0.8154 & 0.1013 & 0.8589 \\
+Yield + policy + dynamic GMM & 0.0617 & 0.8098 & 0.0994 & 0.8590 \\
+Rate + raw momentum & 0.0646 & 0.7951 & 0.1140 & 0.8334 \\
+Rate + momentum + GMM & 0.0640 & 0.8267 & 0.1136 & 0.8369 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.97\linewidth}{\footnotesize All models use the same Stage 14 expanding-window, four-cluster design and identical labelled training and test dates.}
+\end{table}

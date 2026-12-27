@@ -1,0 +1,24 @@
+# Local environments and developer files
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+.Rhistory
+.vscode/
+.idea/
+output/smoke/
+output/*review.zip
+output.zip
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# Keep archived source snapshots, numerical results, report figures and PDF tracked.

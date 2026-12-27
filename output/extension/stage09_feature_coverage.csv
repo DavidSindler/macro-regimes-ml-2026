@@ -1,0 +1,15 @@
+feature,valid_months,missing_months,coverage_percent,first_valid,last_valid,missing_months_since_first
+inflation_yoy,671,1,99.85,1970-01-01,2025-12-01,1.0
+unemployment,671,1,99.85,1970-01-01,2025-12-01,1.0
+industrial_production_yoy,672,0,100.0,1970-01-01,2025-12-01,0.0
+fed_funds_rate,672,0,100.0,1970-01-01,2025-12-01,0.0
+yield_spread,672,0,100.0,1970-01-01,2025-12-01,0.0
+unemployment_change_3m,671,1,99.85,1970-01-01,2025-12-01,1.0
+fed_funds_change_3m,672,0,100.0,1970-01-01,2025-12-01,0.0
+ip_growth_3m_ann,672,0,100.0,1970-01-01,2025-12-01,0.0
+payroll_growth_yoy,672,0,100.0,1970-01-01,2025-12-01,0.0
+housing_starts_growth_yoy,0,672,0.0,,,
+building_permits_growth_yoy,0,672,0.0,,,
+initial_claims_growth_yoy,0,672,0.0,,,
+nfci,659,13,98.07,1971-02-01,2025-12-01,0.0
+real_fed_funds_proxy,671,1,99.85,1970-01-01,2025-12-01,1.0

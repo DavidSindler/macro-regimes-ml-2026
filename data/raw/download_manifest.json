@@ -1,0 +1,82 @@
+[
+  {
+    "series": "CPIAUCSL",
+    "frequency": "monthly",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=1969-01-01&coed=2025-12-31",
+    "rows": 684,
+    "missing": 1,
+    "first_valid": "1969-01-01",
+    "last_valid": "2025-12-01",
+    "retrieved_utc": "2026-12-27T09:08:42.284932+00:00"
+  },
+  {
+    "series": "UNRATE",
+    "frequency": "monthly",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=1969-01-01&coed=2025-12-31",
+    "rows": 684,
+    "missing": 1,
+    "first_valid": "1969-01-01",
+    "last_valid": "2025-12-01",
+    "retrieved_utc": "2026-12-27T09:08:43.679138+00:00"
+  },
+  {
+    "series": "INDPRO",
+    "frequency": "monthly",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=1969-01-01&coed=2025-12-31",
+    "rows": 684,
+    "missing": 0,
+    "first_valid": "1969-01-01",
+    "last_valid": "2025-12-01",
+    "retrieved_utc": "2026-12-27T09:08:47.085718+00:00"
+  },
+  {
+    "series": "FEDFUNDS",
+    "frequency": "monthly",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS&cosd=1969-01-01&coed=2025-12-31",
+    "rows": 684,
+    "missing": 0,
+    "first_valid": "1969-01-01",
+    "last_valid": "2025-12-01",
+    "retrieved_utc": "2026-12-27T09:08:49.522686+00:00"
+  },
+  {
+    "series": "GS10",
+    "frequency": "monthly",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS10&cosd=1969-01-01&coed=2025-12-31",
+    "rows": 684,
+    "missing": 0,
+    "first_valid": "1969-01-01",
+    "last_valid": "2025-12-01",
+    "retrieved_utc": "2026-12-27T09:08:50.948750+00:00"
+  },
+  {
+    "series": "TB3MS",
+    "frequency": "monthly",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS&cosd=1969-01-01&coed=2025-12-31",
+    "rows": 684,
+    "missing": 0,
+    "first_valid": "1969-01-01",
+    "last_valid": "2025-12-01",
+    "retrieved_utc": "2026-12-27T09:08:53.371288+00:00"
+  },
+  {
+    "series": "T10Y2Y",
+    "frequency": "daily",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=1969-01-01&coed=2025-12-31",
+    "rows": 12937,
+    "missing": 545,
+    "first_valid": "1976-06-01",
+    "last_valid": "2025-12-31",
+    "retrieved_utc": "2026-12-27T09:08:55.854606+00:00"
+  },
+  {
+    "series": "USREC",
+    "frequency": "monthly",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USREC&cosd=1969-01-01&coed=2025-12-31",
+    "rows": 684,
+    "missing": 0,
+    "first_valid": "1969-01-01",
+    "last_valid": "2025-12-01",
+    "retrieved_utc": "2026-12-27T09:08:59.209060+00:00"
+  }
+]

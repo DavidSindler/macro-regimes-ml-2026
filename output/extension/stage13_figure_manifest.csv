@@ -1,0 +1,10 @@
+filename_stem,description,suggested_placement,source_stage
+fig01_pca_loadings,Descriptive PCA,Main text / appendix,Stage 03
+fig02_regime_profiles,Six economic regime profiles,Main text,Stages 04–05
+fig03_regime_timeline,Full-sample regime chronology,Appendix,Stages 04–05
+fig04_model_comparison,Matched-sample model and feature-set comparison,Main text,Stage 10
+fig05_case_studies_6m,Six-month probabilities before the four onsets,Appendix,Stage 11
+fig05_case_studies_12m,Twelve-month probabilities before the four onsets,Main text,Stage 11
+fig06_uncertainty,Paired block-bootstrap intervals,Main text,Stage 12
+fig07_calibration,Reliability by fixed probability bins,Appendix,Stage 12
+fig08_volatility,Industrial production volatility: out-of-sample R²,Main text / appendix,Stage 08

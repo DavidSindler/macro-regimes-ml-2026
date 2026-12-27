@@ -1,0 +1,20 @@
+\begin{table}[tbp]
+\caption{Matched all-origin recession forecasts: momentum feature set (Stage 11).}
+\label{tab:main}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & BS (6) & AUC (6) & AP (6) & BS (12) & AUC (12) & AP (12) \\
+\midrule
+Historical frequency & 0.0542 & 0.3201 & 0.0417 & 0.0972 & 0.2929 & 0.0710 \\
+Yield-spread logit & 0.0589 & 0.8160 & 0.1404 & 0.0949 & 0.8797 & 0.3078 \\
+Raw macro (8) & 0.0654 & 0.7953 & 0.1315 & 0.1158 & 0.8184 & 0.2301 \\
+Static GMM & 0.0497 & 0.8299 & 0.1416 & 0.0766 & 0.8618 & 0.3453 \\
+Dynamic GMM & 0.0492 & 0.8455 & 0.1537 & 0.0766 & 0.8611 & 0.3286 \\
+Dynamic + state & 0.0481 & 0.8713 & 0.2006 & 0.0775 & 0.8674 & 0.2951 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.97\linewidth}{\footnotesize BS: Brier score (lower is better). AUC: ROC area; AP: average precision (higher is better). Six months: 426 forecasts, 24 positive. Twelve months: 420 forecasts, 43 positive.}
+\end{table}

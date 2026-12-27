@@ -1,0 +1,733 @@
+horizon,onset,feature_set,model,model_label,date,months_before_onset,in_warning_window,probability,actual
+6,1990-08,common,historical_frequency,Historical frequency,1990-01,7,False,0.08294930875576037,0
+6,1990-08,common,historical_frequency,Historical frequency,1990-02,6,True,0.08256880733944955,1
+6,1990-08,common,historical_frequency,Historical frequency,1990-03,5,True,0.0821917808219178,1
+6,1990-08,common,historical_frequency,Historical frequency,1990-04,4,True,0.08181818181818182,1
+6,1990-08,common,historical_frequency,Historical frequency,1990-05,3,True,0.08144796380090498,1
+6,1990-08,common,historical_frequency,Historical frequency,1990-06,2,True,0.08108108108108109,1
+6,1990-08,common,historical_frequency,Historical frequency,1990-07,1,True,0.08071748878923767,1
+6,2001-04,common,historical_frequency,Historical frequency,1999-10,18,False,0.0718562874251497,0
+6,2001-04,common,historical_frequency,Historical frequency,1999-11,17,False,0.07164179104477612,0
+6,2001-04,common,historical_frequency,Historical frequency,1999-12,16,False,0.07142857142857142,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-01,15,False,0.0712166172106825,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-02,14,False,0.07100591715976332,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-03,13,False,0.07079646017699115,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-04,12,False,0.07058823529411765,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-05,11,False,0.07038123167155426,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-06,10,False,0.07017543859649122,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-07,9,False,0.06997084548104957,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-08,8,False,0.06976744186046512,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-09,7,False,0.06956521739130435,0
+6,2001-04,common,historical_frequency,Historical frequency,2000-10,6,True,0.06936416184971098,1
+6,2001-04,common,historical_frequency,Historical frequency,2000-11,5,True,0.069164265129683,1
+6,2001-04,common,historical_frequency,Historical frequency,2000-12,4,True,0.06896551724137931,1
+6,2001-04,common,historical_frequency,Historical frequency,2001-01,3,True,0.06876790830945559,1
+6,2001-04,common,historical_frequency,Historical frequency,2001-02,2,True,0.06857142857142857,1
+6,2001-04,common,historical_frequency,Historical frequency,2001-03,1,True,0.06837606837606838,1
+6,2008-01,common,historical_frequency,Historical frequency,2006-07,18,False,0.07228915662650602,0
+6,2008-01,common,historical_frequency,Historical frequency,2006-08,17,False,0.07211538461538461,0
+6,2008-01,common,historical_frequency,Historical frequency,2006-09,16,False,0.07194244604316546,0
+6,2008-01,common,historical_frequency,Historical frequency,2006-10,15,False,0.07177033492822966,0
+6,2008-01,common,historical_frequency,Historical frequency,2006-11,14,False,0.07159904534606205,0
+6,2008-01,common,historical_frequency,Historical frequency,2006-12,13,False,0.07142857142857142,0
+6,2008-01,common,historical_frequency,Historical frequency,2007-01,12,False,0.07125890736342043,0
+6,2008-01,common,historical_frequency,Historical frequency,2007-02,11,False,0.07109004739336493,0
+6,2008-01,common,historical_frequency,Historical frequency,2007-03,10,False,0.07092198581560284,0
+6,2008-01,common,historical_frequency,Historical frequency,2007-04,9,False,0.07075471698113207,0
+6,2008-01,common,historical_frequency,Historical frequency,2007-05,8,False,0.07058823529411765,0
+6,2008-01,common,historical_frequency,Historical frequency,2007-06,7,False,0.07042253521126761,0
+6,2008-01,common,historical_frequency,Historical frequency,2007-07,6,True,0.0702576112412178,1
+6,2008-01,common,historical_frequency,Historical frequency,2007-08,5,True,0.07009345794392523,1
+6,2008-01,common,historical_frequency,Historical frequency,2007-09,4,True,0.06993006993006994,1
+6,2008-01,common,historical_frequency,Historical frequency,2007-10,3,True,0.06976744186046512,1
+6,2008-01,common,historical_frequency,Historical frequency,2007-11,2,True,0.06960556844547564,1
+6,2008-01,common,historical_frequency,Historical frequency,2007-12,1,True,0.06944444444444445,1
+6,2020-03,common,historical_frequency,Historical frequency,2018-09,18,False,0.06417112299465241,0
+6,2020-03,common,historical_frequency,Historical frequency,2018-10,17,False,0.06405693950177936,0
+6,2020-03,common,historical_frequency,Historical frequency,2018-11,16,False,0.06394316163410302,0
+6,2020-03,common,historical_frequency,Historical frequency,2018-12,15,False,0.06382978723404255,0
+6,2020-03,common,historical_frequency,Historical frequency,2019-01,14,False,0.06371681415929203,0
+6,2020-03,common,historical_frequency,Historical frequency,2019-02,13,False,0.0636042402826855,0
+6,2020-03,common,historical_frequency,Historical frequency,2019-03,12,False,0.06349206349206349,0
+6,2020-03,common,historical_frequency,Historical frequency,2019-04,11,False,0.06338028169014084,0
+6,2020-03,common,historical_frequency,Historical frequency,2019-05,10,False,0.0632688927943761,0
+6,2020-03,common,historical_frequency,Historical frequency,2019-06,9,False,0.06315789473684211,0
+6,2020-03,common,historical_frequency,Historical frequency,2019-07,8,False,0.06304728546409807,0
+6,2020-03,common,historical_frequency,Historical frequency,2019-08,7,False,0.06293706293706294,0
+6,2020-03,common,historical_frequency,Historical frequency,2019-09,6,True,0.06282722513089005,1
+6,2020-03,common,historical_frequency,Historical frequency,2019-10,5,True,0.0627177700348432,1
+6,2020-03,common,historical_frequency,Historical frequency,2019-11,4,True,0.06260869565217392,1
+6,2020-03,common,historical_frequency,Historical frequency,2019-12,3,True,0.0625,1
+6,2020-03,common,historical_frequency,Historical frequency,2020-01,2,True,0.06239168110918544,1
+6,2020-03,common,historical_frequency,Historical frequency,2020-02,1,True,0.06228373702422145,1
+6,1990-08,common,yield_spread_logit,Yield spread,1990-01,7,False,0.11055604036138424,0
+6,1990-08,common,yield_spread_logit,Yield spread,1990-02,6,True,0.07111950152657716,1
+6,1990-08,common,yield_spread_logit,Yield spread,1990-03,5,True,0.05767653125413744,1
+6,1990-08,common,yield_spread_logit,Yield spread,1990-04,4,True,0.059846196983187216,1
+6,1990-08,common,yield_spread_logit,Yield spread,1990-05,3,True,0.03909633377816457,1
+6,1990-08,common,yield_spread_logit,Yield spread,1990-06,2,True,0.03860493550167356,1
+6,1990-08,common,yield_spread_logit,Yield spread,1990-07,1,True,0.05362905839292471,1
+6,2001-04,common,yield_spread_logit,Yield spread,1999-10,18,False,0.03849217189717332,0
+6,2001-04,common,yield_spread_logit,Yield spread,1999-11,17,False,0.03779208344999589,0
+6,2001-04,common,yield_spread_logit,Yield spread,1999-12,16,False,0.05315388880983538,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-01,15,False,0.045847541391621074,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-02,14,False,0.033358412933672324,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-03,13,False,0.051876903676113334,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-04,12,False,0.08276222676243554,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-05,11,False,0.10855525532252344,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-06,10,False,0.07493006984122969,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-07,9,False,0.09853497447705667,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-08,8,False,0.14053157220834736,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-09,7,False,0.20295021125733756,0
+6,2001-04,common,yield_spread_logit,Yield spread,2000-10,6,True,0.1904889083275926,1
+6,2001-04,common,yield_spread_logit,Yield spread,2000-11,5,True,0.22538843908162562,1
+6,2001-04,common,yield_spread_logit,Yield spread,2000-12,4,True,0.24261842712383822,1
+6,2001-04,common,yield_spread_logit,Yield spread,2001-01,3,True,0.26123023166666237,1
+6,2001-04,common,yield_spread_logit,Yield spread,2001-02,2,True,0.14983989004375725,1
+6,2001-04,common,yield_spread_logit,Yield spread,2001-03,1,True,0.11783726681437587,1
+6,2008-01,common,yield_spread_logit,Yield spread,2006-07,18,False,0.12298893349096217,0
+6,2008-01,common,yield_spread_logit,Yield spread,2006-08,17,False,0.1516869001261558,0
+6,2008-01,common,yield_spread_logit,Yield spread,2006-09,16,False,0.1937683679919768,0
+6,2008-01,common,yield_spread_logit,Yield spread,2006-10,15,False,0.19473830794612945,0
+6,2008-01,common,yield_spread_logit,Yield spread,2006-11,14,False,0.21610201497234655,0
+6,2008-01,common,yield_spread_logit,Yield spread,2006-12,13,False,0.25222587325505547,0
+6,2008-01,common,yield_spread_logit,Yield spread,2007-01,12,False,0.23852890871448032,0
+6,2008-01,common,yield_spread_logit,Yield spread,2007-02,11,False,0.22044991057254015,0
+6,2008-01,common,yield_spread_logit,Yield spread,2007-03,10,False,0.2412328868840461,0
+6,2008-01,common,yield_spread_logit,Yield spread,2007-04,9,False,0.2574589338333483,0
+6,2008-01,common,yield_spread_logit,Yield spread,2007-05,8,False,0.20667149002008053,0
+6,2008-01,common,yield_spread_logit,Yield spread,2007-06,7,False,0.16363459671397942,0
+6,2008-01,common,yield_spread_logit,Yield spread,2007-07,6,True,0.09206565245322929,1
+6,2008-01,common,yield_spread_logit,Yield spread,2007-08,5,True,0.133076618798004,1
+6,2008-01,common,yield_spread_logit,Yield spread,2007-09,4,True,0.09277411741841159,1
+6,2008-01,common,yield_spread_logit,Yield spread,2007-10,3,True,0.07530425880484343,1
+6,2008-01,common,yield_spread_logit,Yield spread,2007-11,2,True,0.07466303557464271,1
+6,2008-01,common,yield_spread_logit,Yield spread,2007-12,1,True,0.053932677840288934,1
+6,2020-03,common,yield_spread_logit,Yield spread,2018-09,18,False,0.06337799128291753,0
+6,2020-03,common,yield_spread_logit,Yield spread,2018-10,17,False,0.06242631499722993,0
+6,2020-03,common,yield_spread_logit,Yield spread,2018-11,16,False,0.059891744869727266,0
+6,2020-03,common,yield_spread_logit,Yield spread,2018-12,15,False,0.06887118588648379,0
+6,2020-03,common,yield_spread_logit,Yield spread,2019-01,14,False,0.10433334943658111,0
+6,2020-03,common,yield_spread_logit,Yield spread,2019-02,13,False,0.12066731056596357,0
+6,2020-03,common,yield_spread_logit,Yield spread,2019-03,12,False,0.1279449975772328,0
+6,2020-03,common,yield_spread_logit,Yield spread,2019-04,11,False,0.14738612255123162,0
+6,2020-03,common,yield_spread_logit,Yield spread,2019-05,10,False,0.1506048600322142,0
+6,2020-03,common,yield_spread_logit,Yield spread,2019-06,9,False,0.16896039027936535,0
+6,2020-03,common,yield_spread_logit,Yield spread,2019-07,8,False,0.1999482464780568,0
+6,2020-03,common,yield_spread_logit,Yield spread,2019-08,7,False,0.18632000849681984,0
+6,2020-03,common,yield_spread_logit,Yield spread,2019-09,6,True,0.25191236493687946,1
+6,2020-03,common,yield_spread_logit,Yield spread,2019-10,5,True,0.2184733080834669,1
+6,2020-03,common,yield_spread_logit,Yield spread,2019-11,4,True,0.16396874732573324,1
+6,2020-03,common,yield_spread_logit,Yield spread,2019-12,3,True,0.12701537025545473,1
+6,2020-03,common,yield_spread_logit,Yield spread,2020-01,2,True,0.11880806288370616,1
+6,2020-03,common,yield_spread_logit,Yield spread,2020-02,1,True,0.1301074173340396,1
+6,1990-08,momentum_8,macro_logit,Macro logistic,1990-01,7,False,0.08748584694838805,0
+6,1990-08,momentum_8,macro_logit,Macro logistic,1990-02,6,True,0.05127920879337721,1
+6,1990-08,momentum_8,macro_logit,Macro logistic,1990-03,5,True,0.04813616797715223,1
+6,1990-08,momentum_8,macro_logit,Macro logistic,1990-04,4,True,0.05819324189584434,1
+6,1990-08,momentum_8,macro_logit,Macro logistic,1990-05,3,True,0.021907192952058258,1
+6,1990-08,momentum_8,macro_logit,Macro logistic,1990-06,2,True,0.024436381125016303,1
+6,1990-08,momentum_8,macro_logit,Macro logistic,1990-07,1,True,0.045722675726866197,1
+6,2001-04,momentum_8,macro_logit,Macro logistic,1999-10,18,False,0.06445054984583796,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,1999-11,17,False,0.07056746049239773,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,1999-12,16,False,0.07508774362859084,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-01,15,False,0.06803692788552877,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-02,14,False,0.05872180304567058,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-03,13,False,0.0694405932775046,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-04,12,False,0.10650440073127393,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-05,11,False,0.18398890784730748,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-06,10,False,0.11484065503998224,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-07,9,False,0.12622246481540467,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-08,8,False,0.14414092002720758,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-09,7,False,0.24528811915156157,0
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-10,6,True,0.3155245824644701,1
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-11,5,True,0.37182986526429607,1
+6,2001-04,momentum_8,macro_logit,Macro logistic,2000-12,4,True,0.41329000980002234,1
+6,2001-04,momentum_8,macro_logit,Macro logistic,2001-01,3,True,0.3878797796142256,1
+6,2001-04,momentum_8,macro_logit,Macro logistic,2001-02,2,True,0.14618560794490662,1
+6,2001-04,momentum_8,macro_logit,Macro logistic,2001-03,1,True,0.1345414674820161,1
+6,2008-01,momentum_8,macro_logit,Macro logistic,2006-07,18,False,0.12875280972504966,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2006-08,17,False,0.13976404263716105,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2006-09,16,False,0.1349757340580722,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2006-10,15,False,0.2548808318031509,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2006-11,14,False,0.4310499830805039,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2006-12,13,False,0.4461935352488839,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-01,12,False,0.2927392636595698,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-02,11,False,0.17303535999202116,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-03,10,False,0.19705220940217585,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-04,9,False,0.2580429263945995,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-05,8,False,0.17552751610315223,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-06,7,False,0.17870492320381065,0
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-07,6,True,0.06041627954208951,1
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-08,5,True,0.09369584513969349,1
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-09,4,True,0.0729683656716501,1
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-10,3,True,0.05796629504116035,1
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-11,2,True,0.06602175082658245,1
+6,2008-01,momentum_8,macro_logit,Macro logistic,2007-12,1,True,0.03306210297171114,1
+6,2020-03,momentum_8,macro_logit,Macro logistic,2018-09,18,False,0.04386721718512648,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2018-10,17,False,0.07029895841204109,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2018-11,16,False,0.05615184554379398,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2018-12,15,False,0.0740870190577939,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-01,14,False,0.08992074464968904,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-02,13,False,0.11957189712233389,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-03,12,False,0.18649976157317286,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-04,11,False,0.21687241138831975,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-05,10,False,0.2718299524041721,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-06,9,False,0.26004108476761256,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-07,8,False,0.303159348624634,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-08,7,False,0.23904523683917978,0
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-09,6,True,0.2844505082926756,1
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-10,5,True,0.2968606595486093,1
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-11,4,True,0.23148099032203465,1
+6,2020-03,momentum_8,macro_logit,Macro logistic,2019-12,3,True,0.1547652324487349,1
+6,2020-03,momentum_8,macro_logit,Macro logistic,2020-01,2,True,0.1269286280498754,1
+6,2020-03,momentum_8,macro_logit,Macro logistic,2020-02,1,True,0.11985243596154548,1
+6,1990-08,momentum_8,gmm_only,Static GMM,1990-01,7,False,0.15947242883263546,0
+6,1990-08,momentum_8,gmm_only,Static GMM,1990-02,6,True,0.14737838491171024,1
+6,1990-08,momentum_8,gmm_only,Static GMM,1990-03,5,True,0.1380376144244114,1
+6,1990-08,momentum_8,gmm_only,Static GMM,1990-04,4,True,0.1431501409802975,1
+6,1990-08,momentum_8,gmm_only,Static GMM,1990-05,3,True,0.11152369760712696,1
+6,1990-08,momentum_8,gmm_only,Static GMM,1990-06,2,True,0.11154194048073653,1
+6,1990-08,momentum_8,gmm_only,Static GMM,1990-07,1,True,0.13483576456970647,1
+6,2001-04,momentum_8,gmm_only,Static GMM,1999-10,18,False,0.06262156343279854,0
+6,2001-04,momentum_8,gmm_only,Static GMM,1999-11,17,False,0.06183079089544078,0
+6,2001-04,momentum_8,gmm_only,Static GMM,1999-12,16,False,0.06019957612953935,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-01,15,False,0.05924420169147375,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-02,14,False,0.05924381518799124,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-03,13,False,0.058808253779250884,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-04,12,False,0.0655160157723694,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-05,11,False,0.0783826324339903,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-06,10,False,0.061248237026088274,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-07,9,False,0.064277191210036,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-08,8,False,0.07123550202149444,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-09,7,False,0.0737138116091619,0
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-10,6,True,0.06741797192109603,1
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-11,5,True,0.06926075361430807,1
+6,2001-04,momentum_8,gmm_only,Static GMM,2000-12,4,True,0.06804929466341299,1
+6,2001-04,momentum_8,gmm_only,Static GMM,2001-01,3,True,0.07500429348658459,1
+6,2001-04,momentum_8,gmm_only,Static GMM,2001-02,2,True,0.07346606035195286,1
+6,2001-04,momentum_8,gmm_only,Static GMM,2001-03,1,True,0.07841729803221499,1
+6,2008-01,momentum_8,gmm_only,Static GMM,2006-07,18,False,0.046026787462113,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2006-08,17,False,0.049246467235274344,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2006-09,16,False,0.050128405887356384,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2006-10,15,False,0.044667639802493164,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2006-11,14,False,0.0441216256635668,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2006-12,13,False,0.04522857324927061,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-01,12,False,0.11583656066081267,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-02,11,False,0.11558312812360645,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-03,10,False,0.0455046998953393,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-04,9,False,0.11435214265142145,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-05,8,False,0.11116469787225643,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-06,7,False,0.112723260277972,0
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-07,6,True,0.10767970225793225,1
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-08,5,True,0.10722748485459106,1
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-09,4,True,0.09138844675708373,1
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-10,3,True,0.09488781978458928,1
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-11,2,True,0.09489241498131709,1
+6,2008-01,momentum_8,gmm_only,Static GMM,2007-12,1,True,0.09003014921558569,1
+6,2020-03,momentum_8,gmm_only,Static GMM,2018-09,18,False,0.07437449931048994,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2018-10,17,False,0.07433926278510836,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2018-11,16,False,0.11048320560936839,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2018-12,15,False,0.1127472079595191,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-01,14,False,0.12412121991392239,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-02,13,False,0.07103925241097998,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-03,12,False,0.07077638737532843,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-04,11,False,0.1223598802694642,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-05,10,False,0.11576074954482697,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-06,9,False,0.12428332427810859,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-07,8,False,0.1231266276260064,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-08,7,False,0.12075543566135195,0
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-09,6,True,0.12649339670205595,1
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-10,5,True,0.12451166014402366,1
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-11,4,True,0.12196642282895612,1
+6,2020-03,momentum_8,gmm_only,Static GMM,2019-12,3,True,0.12228058645084344,1
+6,2020-03,momentum_8,gmm_only,Static GMM,2020-01,2,True,0.12188535155544113,1
+6,2020-03,momentum_8,gmm_only,Static GMM,2020-02,1,True,0.11882992661671388,1
+6,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-01,7,False,0.174929233821657,0
+6,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-02,6,True,0.16978792714716928,1
+6,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-03,5,True,0.16341934496521482,1
+6,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-04,4,True,0.15864821436631218,1
+6,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-05,3,True,0.14049758405532983,1
+6,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-06,2,True,0.13242972496006167,1
+6,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-07,1,True,0.14230101580700136,1
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,1999-10,18,False,0.06284385167076852,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,1999-11,17,False,0.06380718819069509,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,1999-12,16,False,0.05763884008035765,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-01,15,False,0.05673072796361222,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-02,14,False,0.056675025792770464,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-03,13,False,0.055977925431287046,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-04,12,False,0.056911927173369146,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-05,11,False,0.05934444767197851,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-06,10,False,0.06307480005620877,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-07,9,False,0.06742466664458054,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-08,8,False,0.07735630971690767,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-09,7,False,0.08016100283176511,0
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-10,6,True,0.06925159637378006,1
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-11,5,True,0.07212099542401035,1
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-12,4,True,0.06941770638661149,1
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2001-01,3,True,0.08251930438027734,1
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2001-02,2,True,0.08090799594928652,1
+6,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2001-03,1,True,0.10466549576338142,1
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-07,18,False,0.04631080428957034,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-08,17,False,0.04902945240086368,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-09,16,False,0.049610713699961034,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-10,15,False,0.045690699882233704,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-11,14,False,0.047105713056008566,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-12,13,False,0.048438478629517154,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-01,12,False,0.11885811250102503,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-02,11,False,0.11932206593748829,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-03,10,False,0.04615649766679201,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-04,9,False,0.11750038850804632,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-05,8,False,0.11463476288313659,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-06,7,False,0.11481722651589855,0
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-07,6,True,0.11258711827420256,1
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-08,5,True,0.11074288534127533,1
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-09,4,True,0.10356498019223154,1
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-10,3,True,0.09777732430973222,1
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-11,2,True,0.09868519851018318,1
+6,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-12,1,True,0.09254928355685868,1
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2018-09,18,False,0.0757684217951799,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2018-10,17,False,0.07586568293372216,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2018-11,16,False,0.09642592181883984,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2018-12,15,False,0.10078588472391088,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-01,14,False,0.1294982607340204,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-02,13,False,0.07466839298625602,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-03,12,False,0.07392354186189501,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-04,11,False,0.13975221867386828,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-05,10,False,0.13476365005076038,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-06,9,False,0.13879098445536192,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-07,8,False,0.14226088395526498,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-08,7,False,0.13889762598164881,0
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-09,6,True,0.14427136830265821,1
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-10,5,True,0.1438266093366682,1
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-11,4,True,0.14136814119043578,1
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-12,3,True,0.14182877123084633,1
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2020-01,2,True,0.1408515701123169,1
+6,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2020-02,1,True,0.13764064803262452,1
+6,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-01,7,False,0.2037105302678497,0
+6,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-02,6,True,0.19441604906891208,1
+6,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-03,5,True,0.18529500838810978,1
+6,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-04,4,True,0.18243605541329172,1
+6,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-05,3,True,0.15090992512213638,1
+6,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-06,2,True,0.1426131503021764,1
+6,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-07,1,True,0.1619879544182215,1
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1999-10,18,False,0.07282828164096664,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1999-11,17,False,0.0738329843083355,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1999-12,16,False,0.06396855499070836,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-01,15,False,0.06244053625440457,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-02,14,False,0.0618476390217508,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-03,13,False,0.05972241211180097,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-04,12,False,0.0631226845393818,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-05,11,False,0.06582200836331495,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-06,10,False,0.06773002508334978,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-07,9,False,0.07525500442384733,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-08,8,False,0.08748356248514164,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-09,7,False,0.0910593520858663,0
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-10,6,True,0.07580094870982099,1
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-11,5,True,0.07828675416345238,1
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-12,4,True,0.07505627971083907,1
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2001-01,3,True,0.08904059626771163,1
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2001-02,2,True,0.08592660407702428,1
+6,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2001-03,1,True,0.11055392270394518,1
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-07,18,False,0.04290090067772086,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-08,17,False,0.046453870411272406,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-09,16,False,0.050255821196682295,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-10,15,False,0.043557720444449055,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-11,14,False,0.04504055356783638,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-12,13,False,0.047170204847579,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-01,12,False,0.11273695277525347,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-02,11,False,0.11646285713925773,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-03,10,False,0.04716853902467522,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-04,9,False,0.11425841844630166,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-05,8,False,0.11144180482031685,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-06,7,False,0.10935294735340956,0
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-07,6,True,0.11016416312874401,1
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-08,5,True,0.1088151440037445,1
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-09,4,True,0.11798699896536957,1
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-10,3,True,0.10609594816722201,1
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-11,2,True,0.1054990449052116,1
+6,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-12,1,True,0.10310001164916709,1
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2018-09,18,False,0.08673999906440864,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2018-10,17,False,0.08713980541277067,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2018-11,16,False,0.10536951743893073,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2018-12,15,False,0.11525784051036901,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-01,14,False,0.1484678387580017,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-02,13,False,0.0828578148644296,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-03,12,False,0.08196878480094871,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-04,11,False,0.18411341499138742,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-05,10,False,0.16702654962494665,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-06,9,False,0.18783584078828022,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-07,8,False,0.14775787389866366,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-08,7,False,0.15456571925257634,0
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-09,6,True,0.1929135967283786,1
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-10,5,True,0.2073330370089659,1
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-11,4,True,0.19813032111686574,1
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-12,3,True,0.2069976920393581,1
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2020-01,2,True,0.2074819034587138,1
+6,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2020-02,1,True,0.19824888717135558,1
+12,1990-08,common,historical_frequency,Historical frequency,1990-01,7,True,0.17061611374407584,1
+12,1990-08,common,historical_frequency,Historical frequency,1990-02,6,True,0.16981132075471697,1
+12,1990-08,common,historical_frequency,Historical frequency,1990-03,5,True,0.16901408450704225,1
+12,1990-08,common,historical_frequency,Historical frequency,1990-04,4,True,0.16822429906542055,1
+12,1990-08,common,historical_frequency,Historical frequency,1990-05,3,True,0.16744186046511628,1
+12,1990-08,common,historical_frequency,Historical frequency,1990-06,2,True,0.16666666666666666,1
+12,1990-08,common,historical_frequency,Historical frequency,1990-07,1,True,0.16589861751152074,1
+12,2001-04,common,historical_frequency,Historical frequency,1999-10,18,False,0.14634146341463414,0
+12,2001-04,common,historical_frequency,Historical frequency,1999-11,17,False,0.1458966565349544,0
+12,2001-04,common,historical_frequency,Historical frequency,1999-12,16,False,0.14545454545454545,0
+12,2001-04,common,historical_frequency,Historical frequency,2000-01,15,False,0.14501510574018128,0
+12,2001-04,common,historical_frequency,Historical frequency,2000-02,14,False,0.14457831325301204,0
+12,2001-04,common,historical_frequency,Historical frequency,2000-03,13,False,0.14414414414414414,0
+12,2001-04,common,historical_frequency,Historical frequency,2000-04,12,True,0.1437125748502994,1
+12,2001-04,common,historical_frequency,Historical frequency,2000-05,11,True,0.14328358208955225,1
+12,2001-04,common,historical_frequency,Historical frequency,2000-06,10,True,0.14285714285714285,1
+12,2001-04,common,historical_frequency,Historical frequency,2000-07,9,True,0.142433234421365,1
+12,2001-04,common,historical_frequency,Historical frequency,2000-08,8,True,0.14201183431952663,1
+12,2001-04,common,historical_frequency,Historical frequency,2000-09,7,True,0.1415929203539823,1
+12,2001-04,common,historical_frequency,Historical frequency,2000-10,6,True,0.1411764705882353,1
+12,2001-04,common,historical_frequency,Historical frequency,2000-11,5,True,0.14076246334310852,1
+12,2001-04,common,historical_frequency,Historical frequency,2000-12,4,True,0.14035087719298245,1
+12,2001-04,common,historical_frequency,Historical frequency,2001-01,3,True,0.13994169096209913,1
+12,2001-04,common,historical_frequency,Historical frequency,2001-02,2,True,0.13953488372093023,1
+12,2001-04,common,historical_frequency,Historical frequency,2001-03,1,True,0.1391304347826087,1
+12,2008-01,common,historical_frequency,Historical frequency,2006-07,18,False,0.1466992665036675,0
+12,2008-01,common,historical_frequency,Historical frequency,2006-08,17,False,0.14634146341463414,0
+12,2008-01,common,historical_frequency,Historical frequency,2006-09,16,False,0.145985401459854,0
+12,2008-01,common,historical_frequency,Historical frequency,2006-10,15,False,0.14563106796116504,0
+12,2008-01,common,historical_frequency,Historical frequency,2006-11,14,False,0.14527845036319612,0
+12,2008-01,common,historical_frequency,Historical frequency,2006-12,13,False,0.14492753623188406,0
+12,2008-01,common,historical_frequency,Historical frequency,2007-01,12,True,0.14457831325301204,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-02,11,True,0.14423076923076922,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-03,10,True,0.14388489208633093,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-04,9,True,0.14354066985645933,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-05,8,True,0.1431980906921241,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-06,7,True,0.14285714285714285,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-07,6,True,0.14251781472684086,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-08,5,True,0.14218009478672985,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-09,4,True,0.14184397163120568,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-10,3,True,0.14150943396226415,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-11,2,True,0.1411764705882353,1
+12,2008-01,common,historical_frequency,Historical frequency,2007-12,1,True,0.14084507042253522,1
+12,2020-03,common,historical_frequency,Historical frequency,2018-09,18,False,0.12972972972972974,0
+12,2020-03,common,historical_frequency,Historical frequency,2018-10,17,False,0.12949640287769784,0
+12,2020-03,common,historical_frequency,Historical frequency,2018-11,16,False,0.12926391382405744,0
+12,2020-03,common,historical_frequency,Historical frequency,2018-12,15,False,0.12903225806451613,0
+12,2020-03,common,historical_frequency,Historical frequency,2019-01,14,False,0.12880143112701253,0
+12,2020-03,common,historical_frequency,Historical frequency,2019-02,13,False,0.12857142857142856,0
+12,2020-03,common,historical_frequency,Historical frequency,2019-03,12,True,0.12834224598930483,1
+12,2020-03,common,historical_frequency,Historical frequency,2019-04,11,True,0.12811387900355872,1
+12,2020-03,common,historical_frequency,Historical frequency,2019-05,10,True,0.12788632326820604,1
+12,2020-03,common,historical_frequency,Historical frequency,2019-06,9,True,0.1276595744680851,1
+12,2020-03,common,historical_frequency,Historical frequency,2019-07,8,True,0.12743362831858407,1
+12,2020-03,common,historical_frequency,Historical frequency,2019-08,7,True,0.127208480565371,1
+12,2020-03,common,historical_frequency,Historical frequency,2019-09,6,True,0.12698412698412698,1
+12,2020-03,common,historical_frequency,Historical frequency,2019-10,5,True,0.1267605633802817,1
+12,2020-03,common,historical_frequency,Historical frequency,2019-11,4,True,0.1265377855887522,1
+12,2020-03,common,historical_frequency,Historical frequency,2019-12,3,True,0.12631578947368421,1
+12,2020-03,common,historical_frequency,Historical frequency,2020-01,2,True,0.12609457092819615,1
+12,2020-03,common,historical_frequency,Historical frequency,2020-02,1,True,0.1258741258741259,1
+12,1990-08,common,yield_spread_logit,Yield spread,1990-01,7,True,0.3120562005097066,1
+12,1990-08,common,yield_spread_logit,Yield spread,1990-02,6,True,0.23199950504534791,1
+12,1990-08,common,yield_spread_logit,Yield spread,1990-03,5,True,0.20025636981214573,1
+12,1990-08,common,yield_spread_logit,Yield spread,1990-04,4,True,0.20558945407917573,1
+12,1990-08,common,yield_spread_logit,Yield spread,1990-05,3,True,0.15042310134834994,1
+12,1990-08,common,yield_spread_logit,Yield spread,1990-06,2,True,0.1488455466585529,1
+12,1990-08,common,yield_spread_logit,Yield spread,1990-07,1,True,0.1891170005534638,1
+12,2001-04,common,yield_spread_logit,Yield spread,1999-10,18,False,0.11316156047215313,0
+12,2001-04,common,yield_spread_logit,Yield spread,1999-11,17,False,0.11097790349437774,0
+12,2001-04,common,yield_spread_logit,Yield spread,1999-12,16,False,0.1509391685014481,0
+12,2001-04,common,yield_spread_logit,Yield spread,2000-01,15,False,0.13172435403176938,0
+12,2001-04,common,yield_spread_logit,Yield spread,2000-02,14,False,0.0980837970292164,0
+12,2001-04,common,yield_spread_logit,Yield spread,2000-03,13,False,0.14586877910535923,0
+12,2001-04,common,yield_spread_logit,Yield spread,2000-04,12,True,0.21786156099314308,1
+12,2001-04,common,yield_spread_logit,Yield spread,2000-05,11,True,0.27173394587103633,1
+12,2001-04,common,yield_spread_logit,Yield spread,2000-06,10,True,0.19944900302710555,1
+12,2001-04,common,yield_spread_logit,Yield spread,2000-07,9,True,0.2506339571774549,1
+12,2001-04,common,yield_spread_logit,Yield spread,2000-08,8,True,0.3321703375715187,1
+12,2001-04,common,yield_spread_logit,Yield spread,2000-09,7,True,0.43463887763967957,1
+12,2001-04,common,yield_spread_logit,Yield spread,2000-10,6,True,0.4157357217529065,1
+12,2001-04,common,yield_spread_logit,Yield spread,2000-11,5,True,0.46783246046922106,1
+12,2001-04,common,yield_spread_logit,Yield spread,2000-12,4,True,0.49253526569146716,1
+12,2001-04,common,yield_spread_logit,Yield spread,2001-01,3,True,0.5169128298642464,1
+12,2001-04,common,yield_spread_logit,Yield spread,2001-02,2,True,0.3506550278569187,1
+12,2001-04,common,yield_spread_logit,Yield spread,2001-03,1,True,0.2924000337674639,1
+12,2008-01,common,yield_spread_logit,Yield spread,2006-07,18,False,0.3134610088252075,0
+12,2008-01,common,yield_spread_logit,Yield spread,2006-08,17,False,0.3696854105844848,0
+12,2008-01,common,yield_spread_logit,Yield spread,2006-09,16,False,0.44365432169229296,0
+12,2008-01,common,yield_spread_logit,Yield spread,2006-10,15,False,0.4459890868988968,0
+12,2008-01,common,yield_spread_logit,Yield spread,2006-11,14,False,0.4799572732221099,0
+12,2008-01,common,yield_spread_logit,Yield spread,2006-12,13,False,0.5317869868833534,0
+12,2008-01,common,yield_spread_logit,Yield spread,2007-01,12,True,0.5125920538563303,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-02,11,True,0.4860211642827433,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-03,10,True,0.5144586780353082,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-04,9,True,0.5354561859147504,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-05,8,True,0.4619696397870383,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-06,7,True,0.39107538859225777,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-07,6,True,0.24751984616075431,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-08,5,True,0.3349764446511884,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-09,4,True,0.24915443241363242,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-10,3,True,0.20775700619656606,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-11,2,True,0.2058890098722869,1
+12,2008-01,common,yield_spread_logit,Yield spread,2007-12,1,True,0.15370430869767068,1
+12,2020-03,common,yield_spread_logit,Yield spread,2018-09,18,False,0.16199981810887887,0
+12,2020-03,common,yield_spread_logit,Yield spread,2018-10,17,False,0.1594780331613863,0
+12,2020-03,common,yield_spread_logit,Yield spread,2018-11,16,False,0.15287701242759777,0
+12,2020-03,common,yield_spread_logit,Yield spread,2018-12,15,False,0.17612061687103767,0
+12,2020-03,common,yield_spread_logit,Yield spread,2019-01,14,False,0.26328981899195364,0
+12,2020-03,common,yield_spread_logit,Yield spread,2019-02,13,False,0.3008321740972856,0
+12,2020-03,common,yield_spread_logit,Yield spread,2019-03,12,True,0.3170999908563002,1
+12,2020-03,common,yield_spread_logit,Yield spread,2019-04,11,True,0.35883668750406766,1
+12,2020-03,common,yield_spread_logit,Yield spread,2019-05,10,True,0.365635685773403,1
+12,2020-03,common,yield_spread_logit,Yield spread,2019-06,9,True,0.40234055665907514,1
+12,2020-03,common,yield_spread_logit,Yield spread,2019-07,8,True,0.4597628549527682,1
+12,2020-03,common,yield_spread_logit,Yield spread,2019-08,7,True,0.43584640733457297,1
+12,2020-03,common,yield_spread_logit,Yield spread,2019-09,6,True,0.5451808989725385,1
+12,2020-03,common,yield_spread_logit,Yield spread,2019-10,5,True,0.4932808690913843,1
+12,2020-03,common,yield_spread_logit,Yield spread,2019-11,4,True,0.3953363116664565,1
+12,2020-03,common,yield_spread_logit,Yield spread,2019-12,3,True,0.3186084711941533,1
+12,2020-03,common,yield_spread_logit,Yield spread,2020-01,2,True,0.30085171096070357,1
+12,2020-03,common,yield_spread_logit,Yield spread,2020-02,1,True,0.3266924303525547,1
+12,1990-08,momentum_8,macro_logit,Macro logistic,1990-01,7,True,0.1888140555259926,1
+12,1990-08,momentum_8,macro_logit,Macro logistic,1990-02,6,True,0.13947592986670093,1
+12,1990-08,momentum_8,macro_logit,Macro logistic,1990-03,5,True,0.18919109299105674,1
+12,1990-08,momentum_8,macro_logit,Macro logistic,1990-04,4,True,0.23053624993633423,1
+12,1990-08,momentum_8,macro_logit,Macro logistic,1990-05,3,True,0.08689242701283527,1
+12,1990-08,momentum_8,macro_logit,Macro logistic,1990-06,2,True,0.06343681367603536,1
+12,1990-08,momentum_8,macro_logit,Macro logistic,1990-07,1,True,0.1099825253732949,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,1999-10,18,False,0.16601237494525592,0
+12,2001-04,momentum_8,macro_logit,Macro logistic,1999-11,17,False,0.22259062527427487,0
+12,2001-04,momentum_8,macro_logit,Macro logistic,1999-12,16,False,0.20816035558718937,0
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-01,15,False,0.25904314314464605,0
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-02,14,False,0.15625962324782963,0
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-03,13,False,0.1653074182834247,0
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-04,12,True,0.2306779969999616,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-05,11,True,0.38957163435835906,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-06,10,True,0.2533101054557202,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-07,9,True,0.24960299082343396,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-08,8,True,0.20798351681605956,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-09,7,True,0.3229730753117726,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-10,6,True,0.4725605345907171,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-11,5,True,0.5388825558868852,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2000-12,4,True,0.6299849437398498,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2001-01,3,True,0.5215473973328916,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2001-02,2,True,0.2105834402526216,1
+12,2001-04,momentum_8,macro_logit,Macro logistic,2001-03,1,True,0.18856581755655777,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2006-07,18,False,0.40323175257694377,0
+12,2008-01,momentum_8,macro_logit,Macro logistic,2006-08,17,False,0.3569693641301162,0
+12,2008-01,momentum_8,macro_logit,Macro logistic,2006-09,16,False,0.34759325300534594,0
+12,2008-01,momentum_8,macro_logit,Macro logistic,2006-10,15,False,0.41174416630265476,0
+12,2008-01,momentum_8,macro_logit,Macro logistic,2006-11,14,False,0.6182590423583892,0
+12,2008-01,momentum_8,macro_logit,Macro logistic,2006-12,13,False,0.6089738126746539,0
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-01,12,True,0.5610895058911654,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-02,11,True,0.29196239848382355,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-03,10,True,0.43924460430651,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-04,9,True,0.4689566621817532,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-05,8,True,0.4485618060812407,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-06,7,True,0.41095323408644535,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-07,6,True,0.1447171484725222,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-08,5,True,0.16192182191974722,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-09,4,True,0.13259899272033285,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-10,3,True,0.14493240526444057,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-11,2,True,0.1952822964577729,1
+12,2008-01,momentum_8,macro_logit,Macro logistic,2007-12,1,True,0.13075353913933307,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2018-09,18,False,0.1987845242974388,0
+12,2020-03,momentum_8,macro_logit,Macro logistic,2018-10,17,False,0.2630141881265772,0
+12,2020-03,momentum_8,macro_logit,Macro logistic,2018-11,16,False,0.1757470747871578,0
+12,2020-03,momentum_8,macro_logit,Macro logistic,2018-12,15,False,0.1711750382975321,0
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-01,14,False,0.17064304155139384,0
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-02,13,False,0.1738059293128339,0
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-03,12,True,0.23781502489119122,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-04,11,True,0.3110817596895443,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-05,10,True,0.4380063356670301,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-06,9,True,0.4676365836915635,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-07,8,True,0.5168537694076131,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-08,7,True,0.4250838317694437,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-09,6,True,0.5625356459576132,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-10,5,True,0.5613117690645101,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-11,4,True,0.46874754566453253,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2019-12,3,True,0.34334903569529024,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2020-01,2,True,0.29680594286203216,1
+12,2020-03,momentum_8,macro_logit,Macro logistic,2020-02,1,True,0.34447939501672464,1
+12,1990-08,momentum_8,gmm_only,Static GMM,1990-01,7,True,0.4608718398498418,1
+12,1990-08,momentum_8,gmm_only,Static GMM,1990-02,6,True,0.42835471775641143,1
+12,1990-08,momentum_8,gmm_only,Static GMM,1990-03,5,True,0.3988143183829643,1
+12,1990-08,momentum_8,gmm_only,Static GMM,1990-04,4,True,0.4120760447321003,1
+12,1990-08,momentum_8,gmm_only,Static GMM,1990-05,3,True,0.3148135951641153,1
+12,1990-08,momentum_8,gmm_only,Static GMM,1990-06,2,True,0.31447785470983436,1
+12,1990-08,momentum_8,gmm_only,Static GMM,1990-07,1,True,0.3832566362352664,1
+12,2001-04,momentum_8,gmm_only,Static GMM,1999-10,18,False,0.19718061856770225,0
+12,2001-04,momentum_8,gmm_only,Static GMM,1999-11,17,False,0.19402466909620536,0
+12,2001-04,momentum_8,gmm_only,Static GMM,1999-12,16,False,0.15478966174050418,0
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-01,15,False,0.15140698872390068,0
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-02,14,False,0.15129101812725268,0
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-03,13,False,0.1484467414793641,0
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-04,12,True,0.1613032160337704,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-05,11,True,0.1848553940458022,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-06,10,True,0.1887793812794402,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-07,9,True,0.19624820056844652,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-08,8,True,0.21164549279668288,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-09,7,True,0.21792722298574288,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-10,6,True,0.20548996001043382,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-11,5,True,0.20911751606328768,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2000-12,4,True,0.20669764538088103,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2001-01,3,True,0.22031152946302107,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2001-02,2,True,0.2149118154059567,1
+12,2001-04,momentum_8,gmm_only,Static GMM,2001-03,1,True,0.21353314832780135,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2006-07,18,False,0.11177019782505174,0
+12,2008-01,momentum_8,gmm_only,Static GMM,2006-08,17,False,0.11917969840738234,0
+12,2008-01,momentum_8,gmm_only,Static GMM,2006-09,16,False,0.12127475216627012,0
+12,2008-01,momentum_8,gmm_only,Static GMM,2006-10,15,False,0.10893003204921568,0
+12,2008-01,momentum_8,gmm_only,Static GMM,2006-11,14,False,0.10747725576906111,0
+12,2008-01,momentum_8,gmm_only,Static GMM,2006-12,13,False,0.10984125108353811,0
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-01,12,True,0.2836896061244622,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-02,11,True,0.28229757067354766,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-03,10,True,0.10963364418251663,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-04,9,True,0.2772468751209167,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-05,8,True,0.2693238926491844,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-06,7,True,0.2719713166542793,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-07,6,True,0.2598268781661279,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-08,5,True,0.25729558343995185,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-09,4,True,0.2216564575054063,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-10,3,True,0.22808212135210534,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-11,2,True,0.22695101036395138,1
+12,2008-01,momentum_8,gmm_only,Static GMM,2007-12,1,True,0.2152594734796206,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2018-09,18,False,0.1704061379196023,0
+12,2020-03,momentum_8,gmm_only,Static GMM,2018-10,17,False,0.17087260571082494,0
+12,2020-03,momentum_8,gmm_only,Static GMM,2018-11,16,False,0.2500017553102499,0
+12,2020-03,momentum_8,gmm_only,Static GMM,2018-12,15,False,0.25188500125954083,0
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-01,14,False,0.2825350225934718,0
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-02,13,False,0.16308204804310164,0
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-03,12,True,0.16259744088170658,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-04,11,True,0.2711724515984729,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-05,10,True,0.2543751835708165,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-06,9,True,0.2757647664456059,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-07,8,True,0.27286271504926746,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-08,7,True,0.26626636074250554,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-09,6,True,0.2809168210007158,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-10,5,True,0.2776662403058697,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-11,4,True,0.27281467462819264,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2019-12,3,True,0.2740640586070294,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2020-01,2,True,0.27373235187017037,1
+12,2020-03,momentum_8,gmm_only,Static GMM,2020-02,1,True,0.2663220180313477,1
+12,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-01,7,True,0.4604391203482987,1
+12,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-02,6,True,0.4354363188880954,1
+12,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-03,5,True,0.410305507572744,1
+12,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-04,4,True,0.4247464431724692,1
+12,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-05,3,True,0.32959300798301894,1
+12,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-06,2,True,0.3299363795861506,1
+12,1990-08,momentum_8,gmm_dynamic,Dynamic GMM,1990-07,1,True,0.3936226301674262,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,1999-10,18,False,0.20223209222997374,0
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,1999-11,17,False,0.2030851123941369,0
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,1999-12,16,False,0.15830187579239755,0
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-01,15,False,0.15462847901774138,0
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-02,14,False,0.15387095312623855,0
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-03,13,False,0.1514495060427238,0
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-04,12,True,0.16245236202880642,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-05,11,True,0.17872161787476068,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-06,10,True,0.19554983261263323,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-07,9,True,0.20370341310463375,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-08,8,True,0.21692142950625143,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-09,7,True,0.22298862796094784,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-10,6,True,0.21177219233710368,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-11,5,True,0.21688946612874105,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2000-12,4,True,0.21444236531518843,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2001-01,3,True,0.2259204791462004,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2001-02,2,True,0.22005034401573628,1
+12,2001-04,momentum_8,gmm_dynamic,Dynamic GMM,2001-03,1,True,0.2146067939400547,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-07,18,False,0.11455446408376867,0
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-08,17,False,0.1216550131133381,0
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-09,16,False,0.12235610384815948,0
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-10,15,False,0.11208771470295353,0
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-11,14,False,0.11477358912318915,0
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2006-12,13,False,0.11763532565608523,0
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-01,12,True,0.2968115440342627,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-02,11,True,0.2948286257279176,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-03,10,True,0.11304394652861295,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-04,9,True,0.2879364650489704,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-05,8,True,0.2807634024627044,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-06,7,True,0.27967656641981675,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-07,6,True,0.27167931189323186,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-08,5,True,0.26577135115761824,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-09,4,True,0.24306729883245676,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-10,3,True,0.2346746930497164,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-11,2,True,0.23489837886427706,1
+12,2008-01,momentum_8,gmm_dynamic,Dynamic GMM,2007-12,1,True,0.22210540948574892,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2018-09,18,False,0.17204129061791518,0
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2018-10,17,False,0.17284689769281844,0
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2018-11,16,False,0.2277194078777565,0
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2018-12,15,False,0.2573050493097025,0
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-01,14,False,0.29095064135185017,0
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-02,13,False,0.16984629564926693,0
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-03,12,True,0.16858543945750343,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-04,11,True,0.28822766284165463,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-05,10,True,0.27404247902835005,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-06,9,True,0.2867428881436125,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-07,8,True,0.29056606568302257,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-08,7,True,0.28224045871452047,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-09,6,True,0.2957315043447613,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-10,5,True,0.29369454992438965,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-11,4,True,0.2889286328266648,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2019-12,3,True,0.2910908114301066,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2020-01,2,True,0.29008188815827407,1
+12,2020-03,momentum_8,gmm_dynamic,Dynamic GMM,2020-02,1,True,0.2840185754769129,1
+12,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-01,7,True,0.4308298165885455,1
+12,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-02,6,True,0.3987395216190855,1
+12,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-03,5,True,0.37353704564799534,1
+12,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-04,4,True,0.39982661482263815,1
+12,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-05,3,True,0.28170708232919156,1
+12,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-06,2,True,0.2845771690322936,1
+12,1990-08,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1990-07,1,True,0.3722791945038444,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1999-10,18,False,0.18617511312084167,0
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1999-11,17,False,0.18610841516159837,0
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,1999-12,16,False,0.11376324880209064,0
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-01,15,False,0.11078878885421585,0
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-02,14,False,0.109594328766059,0
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-03,13,False,0.10616400722704922,0
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-04,12,True,0.12250890718999416,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-05,11,True,0.13532730137545668,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-06,10,True,0.15564342094301453,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-07,9,True,0.17897002688339417,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-08,8,True,0.20630157954467002,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-09,7,True,0.20589612986083272,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-10,6,True,0.2123822494615717,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-11,5,True,0.21725968338454427,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2000-12,4,True,0.21578545163370397,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2001-01,3,True,0.22233060830439824,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2001-02,2,True,0.21381090266128544,1
+12,2001-04,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2001-03,1,True,0.19410049129953744,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-07,18,False,0.09996162216191036,0
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-08,17,False,0.10883846840564684,0
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-09,16,False,0.1120122676424174,0
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-10,15,False,0.09564020989151983,0
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-11,14,False,0.09810287060242961,0
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2006-12,13,False,0.10285582637168901,0
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-01,12,True,0.2558734526582159,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-02,11,True,0.2618179909848613,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-03,10,True,0.10014013917921173,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-04,9,True,0.2567628929932869,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-05,8,True,0.2516518438136588,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-06,7,True,0.24431201984416157,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-07,6,True,0.24477944471254362,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-08,5,True,0.23988149116303464,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-09,4,True,0.2581335930906434,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-10,3,True,0.23581388254056254,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-11,2,True,0.2326857807567099,1
+12,2008-01,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2007-12,1,True,0.22929485256471152,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2018-09,18,False,0.19564948705284405,0
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2018-10,17,False,0.1968980635295443,0
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2018-11,16,False,0.248016592381543,0
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2018-12,15,False,0.2831644732655635,0
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-01,14,False,0.30552589056854446,0
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-02,13,False,0.1853431596698904,0
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-03,12,True,0.18436867314172858,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-04,11,True,0.35541807942297504,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-05,10,True,0.31807919875919843,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-06,9,True,0.3673468424744242,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-07,8,True,0.3158886729225826,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-08,7,True,0.3161630809104293,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-09,6,True,0.3826175226913533,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-10,5,True,0.39172421645926925,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-11,4,True,0.37449603006615384,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2019-12,3,True,0.39205793952294915,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2020-01,2,True,0.39625911617996284,1
+12,2020-03,momentum_8,gmm_dynamic_state,Extended dynamic GMM,2020-02,1,True,0.3802556731223968,1

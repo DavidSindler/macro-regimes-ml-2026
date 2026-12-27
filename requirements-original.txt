@@ -1,0 +1,11 @@
+# Versions in the original Python 3.14 environment accompanying the paper.
+# Use with Python 3.14 if the exact releases are available on your platform.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+seaborn==0.13.2
+threadpoolctl==3.8.0
+joblib==1.6.0
+requests==2.34.2

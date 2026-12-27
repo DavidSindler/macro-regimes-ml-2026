@@ -1,0 +1,1094 @@
+{
+  "status": "REQUEST_SUCCEEDED",
+  "responseTime": 24,
+  "message": [],
+  "Results": {
+    "series": [
+      {
+        "seriesID": "CES0000000001",
+        "data": [
+          {
+            "year": "1963",
+            "period": "M12",
+            "periodName": "December",
+            "value": "57361",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M11",
+            "periodName": "November",
+            "value": "57255",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M10",
+            "periodName": "October",
+            "value": "57283",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M09",
+            "periodName": "September",
+            "value": "57078",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M08",
+            "periodName": "August",
+            "value": "56910",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M07",
+            "periodName": "July",
+            "value": "56794",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M06",
+            "periodName": "June",
+            "value": "56659",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M05",
+            "periodName": "May",
+            "value": "56616",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M04",
+            "periodName": "April",
+            "value": "56580",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M03",
+            "periodName": "March",
+            "value": "56320",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M02",
+            "periodName": "February",
+            "value": "56230",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1963",
+            "period": "M01",
+            "periodName": "January",
+            "value": "56115",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M12",
+            "periodName": "December",
+            "value": "56028",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M11",
+            "periodName": "November",
+            "value": "56056",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M10",
+            "periodName": "October",
+            "value": "56041",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M09",
+            "periodName": "September",
+            "value": "55978",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M08",
+            "periodName": "August",
+            "value": "55838",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M07",
+            "periodName": "July",
+            "value": "55746",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M06",
+            "periodName": "June",
+            "value": "55644",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M05",
+            "periodName": "May",
+            "value": "55628",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M04",
+            "periodName": "April",
+            "value": "55602",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M03",
+            "periodName": "March",
+            "value": "55275",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M02",
+            "periodName": "February",
+            "value": "55188",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1962",
+            "period": "M01",
+            "periodName": "January",
+            "value": "54891",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M12",
+            "periodName": "December",
+            "value": "54872",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M11",
+            "periodName": "November",
+            "value": "54742",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M10",
+            "periodName": "October",
+            "value": "54522",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M09",
+            "periodName": "September",
+            "value": "54388",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M08",
+            "periodName": "August",
+            "value": "54298",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M07",
+            "periodName": "July",
+            "value": "54123",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M06",
+            "periodName": "June",
+            "value": "53977",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M05",
+            "periodName": "May",
+            "value": "53786",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M04",
+            "periodName": "April",
+            "value": "53627",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M03",
+            "periodName": "March",
+            "value": "53659",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M02",
+            "periodName": "February",
+            "value": "53557",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1961",
+            "period": "M01",
+            "periodName": "January",
+            "value": "53683",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M12",
+            "periodName": "December",
+            "value": "53742",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M11",
+            "periodName": "November",
+            "value": "53961",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M10",
+            "periodName": "October",
+            "value": "54142",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M09",
+            "periodName": "September",
+            "value": "54227",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M08",
+            "periodName": "August",
+            "value": "54272",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M07",
+            "periodName": "July",
+            "value": "54306",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M06",
+            "periodName": "June",
+            "value": "54348",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M05",
+            "periodName": "May",
+            "value": "54475",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M04",
+            "periodName": "April",
+            "value": "54813",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M03",
+            "periodName": "March",
+            "value": "54454",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M02",
+            "periodName": "February",
+            "value": "54513",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1960",
+            "period": "M01",
+            "periodName": "January",
+            "value": "54274",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M12",
+            "periodName": "December",
+            "value": "54174",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M11",
+            "periodName": "November",
+            "value": "53634",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M10",
+            "periodName": "October",
+            "value": "53358",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M09",
+            "periodName": "September",
+            "value": "53428",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M08",
+            "periodName": "August",
+            "value": "53336",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M07",
+            "periodName": "July",
+            "value": "53804",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M06",
+            "periodName": "June",
+            "value": "53681",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M05",
+            "periodName": "May",
+            "value": "53550",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M04",
+            "periodName": "April",
+            "value": "53321",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M03",
+            "periodName": "March",
+            "value": "53014",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M02",
+            "periodName": "February",
+            "value": "52688",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1959",
+            "period": "M01",
+            "periodName": "January",
+            "value": "52478",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M12",
+            "periodName": "December",
+            "value": "52085",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M11",
+            "periodName": "November",
+            "value": "51944",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M10",
+            "periodName": "October",
+            "value": "51485",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M09",
+            "periodName": "September",
+            "value": "51506",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M08",
+            "periodName": "August",
+            "value": "51233",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M07",
+            "periodName": "July",
+            "value": "51039",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M06",
+            "periodName": "June",
+            "value": "50914",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M05",
+            "periodName": "May",
+            "value": "50914",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M04",
+            "periodName": "April",
+            "value": "51027",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M03",
+            "periodName": "March",
+            "value": "51299",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M02",
+            "periodName": "February",
+            "value": "51576",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1958",
+            "period": "M01",
+            "periodName": "January",
+            "value": "52076",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M12",
+            "periodName": "December",
+            "value": "52384",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M11",
+            "periodName": "November",
+            "value": "52558",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M10",
+            "periodName": "October",
+            "value": "52763",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M09",
+            "periodName": "September",
+            "value": "52934",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M08",
+            "periodName": "August",
+            "value": "53128",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M07",
+            "periodName": "July",
+            "value": "53123",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M06",
+            "periodName": "June",
+            "value": "53067",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M05",
+            "periodName": "May",
+            "value": "53150",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M04",
+            "periodName": "April",
+            "value": "53238",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M03",
+            "periodName": "March",
+            "value": "53156",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M02",
+            "periodName": "February",
+            "value": "53097",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1957",
+            "period": "M01",
+            "periodName": "January",
+            "value": "52887",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M12",
+            "periodName": "December",
+            "value": "52929",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M11",
+            "periodName": "November",
+            "value": "52821",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M10",
+            "periodName": "October",
+            "value": "52777",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M09",
+            "periodName": "September",
+            "value": "52604",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M08",
+            "periodName": "August",
+            "value": "52631",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M07",
+            "periodName": "July",
+            "value": "51955",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M06",
+            "periodName": "June",
+            "value": "52586",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M05",
+            "periodName": "May",
+            "value": "52506",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M04",
+            "periodName": "April",
+            "value": "52375",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M03",
+            "periodName": "March",
+            "value": "52294",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M02",
+            "periodName": "February",
+            "value": "52167",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1956",
+            "period": "M01",
+            "periodName": "January",
+            "value": "51975",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M12",
+            "periodName": "December",
+            "value": "51805",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M11",
+            "periodName": "November",
+            "value": "51592",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M10",
+            "periodName": "October",
+            "value": "51429",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M09",
+            "periodName": "September",
+            "value": "51266",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M08",
+            "periodName": "August",
+            "value": "51111",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M07",
+            "periodName": "July",
+            "value": "50987",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M06",
+            "periodName": "June",
+            "value": "50790",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M05",
+            "periodName": "May",
+            "value": "50512",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M04",
+            "periodName": "April",
+            "value": "50248",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M03",
+            "periodName": "March",
+            "value": "49962",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M02",
+            "periodName": "February",
+            "value": "49644",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1955",
+            "period": "M01",
+            "periodName": "January",
+            "value": "49496",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M12",
+            "periodName": "December",
+            "value": "49331",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M11",
+            "periodName": "November",
+            "value": "49180",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M10",
+            "periodName": "October",
+            "value": "48942",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M09",
+            "periodName": "September",
+            "value": "48886",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M08",
+            "periodName": "August",
+            "value": "48826",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M07",
+            "periodName": "July",
+            "value": "48835",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M06",
+            "periodName": "June",
+            "value": "48895",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M05",
+            "periodName": "May",
+            "value": "48965",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M04",
+            "periodName": "April",
+            "value": "49179",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M03",
+            "periodName": "March",
+            "value": "49157",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M02",
+            "periodName": "February",
+            "value": "49382",
+            "footnotes": [
+              {}
+            ]
+          },
+          {
+            "year": "1954",
+            "period": "M01",
+            "periodName": "January",
+            "value": "49469",
+            "footnotes": [
+              {}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

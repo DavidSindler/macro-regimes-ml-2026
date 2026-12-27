@@ -1,0 +1,19 @@
+{
+  "provider": "Federal Reserve Bank of Chicago",
+  "page": "https://www.chicagofed.org/research/data/nfci/current-data",
+  "terms": "https://www.chicagofed.org/utilities/legal-notices",
+  "frequency": "weekly_friday",
+  "unit": "index; tighter conditions positive",
+  "series": "nfci",
+  "method": "automatic_original_provider",
+  "source_url": "https://api.data.chicagofed.org/NFCI/nfci-data-series-csv.csv",
+  "input_file": "snapshots/nfci.csv",
+  "sha256": "8e8ee507043fcb98f21abc5e2f674fba49cee9a6df4bff4bf6d3a4d06558547a",
+  "retrieved_utc": "2026-12-25T19:22:25.684953+00:00",
+  "provider_payloads": [
+    "chicago_nfci_source.csv"
+  ],
+  "payload_sha256": {
+    "chicago_nfci_source.csv": "9d03f5f8da6fb171f841b8a6f2c1f0dfc7cd6dcdfd377c2f2a52270b7f6a52de"
+  }
+}

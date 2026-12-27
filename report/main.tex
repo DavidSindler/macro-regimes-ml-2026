@@ -1,0 +1,223 @@
+% AI-assisted research manuscript: ChatGPT (OpenAI), December 2026.
+% See Appendix A for the declaration. Values originate in the supplied project outputs.
+\documentclass[final,hidelinks,onefignum,onetabnum]{siamart251216}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\setlength{\emergencystretch}{2em}
+\headers{MACROECONOMIC REGIMES AND U.S. RECESSION FORECASTING}{D. SINDLER}
+\title{Macroeconomic Regimes and U.S. Recession Forecasting: Evidence from Unsupervised Machine Learning, 1970--2025}
+\author{David Sindler\thanks{HEC Lausanne, University of Lausanne. Advanced Data Analytics, Autumn 2026.}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\logit}{\operatorname{logit}}
+\ifpdf
+\hypersetup{pdftitle={Macroeconomic Regimes and U.S. Recession Forecasting},pdfauthor={David Sindler}}
+\fi
+\begin{document}
+\maketitle
+\begin{abstract}
+Can macroeconomic regimes discovered without recession labels improve early warning of U.S. recessions? This paper combines principal component analysis (PCA), k-means and Gaussian mixture models (GMMs) with chronological probabilistic forecasting using monthly observations from 1970 to 2025. Six descriptive clusters distinguish inflationary tightening, two contraction environments and other economic conditions. In a pseudo-out-of-sample exercise beginning in 1990, a four-component GMM fitted to eight macroeconomic and momentum indicators yields a twelve-month recession-onset Brier score of 0.0766, against 0.0949 for a yield-spread logit. However, paired block-bootstrap intervals do not establish superiority over the yield-spread model. More importantly, when rate information is excluded from regime construction and a yield-spread and policy-rate benchmark is controlled for, adding regime probabilities does not improve the primary Brier scores. Dynamic regime features provide little stable additional benefit, and regime-based forecasts of future industrial-production volatility generally fail to beat a simple autoregressive benchmark in squared-error loss. Clustering is useful for organizing macroeconomic information, but offers limited evidence of incremental forecasting value beyond conventional predictors. The small number of distinct recessions and use of revised data constrain inference.
+\end{abstract}
+\begin{keywords}
+macroeconomic regimes, recession forecasting, principal component analysis, Gaussian mixture models, yield curve, pseudo-out-of-sample validation
+\end{keywords}
+\begin{MSCcodes}
+62H25, 62H30, 62M10, 91B84
+\end{MSCcodes}
+
+\section{Introduction}
+A macroeconomic indicator can convey different information across economic environments. High inflation can accompany rapid growth or stagnation, while a low policy rate can reflect stabilization or deterioration. U.S. experience since 1970 spans the Great Inflation, disinflation, the Great Moderation, financial crises and the pandemic.
+
+This paper investigates whether unsupervised representations of inflation, unemployment, output growth and interest rates improve recession forecasting. Its contribution is to distinguish three propositions: first, the data may exhibit economically interpretable clusters; second, their estimated membership probabilities may provide useful predictors of future recession onset; third, these representations may add predictive value \emph{conditional on} conventional rate-based indicators. A cluster with a high historical recession share need not identify future turning points. Likewise, a successful regime-based forecasting model may largely exploit the same information as the yield curve.
+
+The analysis begins with a descriptive study using 1970--2025 observations, followed by chronological six- and twelve-month forecasts beginning in 1990. Feature expansion and dynamic regime probabilities investigate the role of momentum, financial conditions and evolving states. An incremental exercise then excludes direct rate inputs from regime formation and tests whether membership probabilities complement a yield-spread and policy-rate logit. Future industrial-production volatility is a secondary outcome. The findings demonstrate descriptive usefulness but little robust incremental predictive benefit.
+
+\section{Research question and relevant literature}
+The central research question is: \emph{Can unsupervised macroeconomic regime representations provide incremental predictive information about U.S. recession onsets over the next six or twelve months, beyond conventional interest-rate indicators?} A secondary question asks whether the same representations predict future volatility in real activity.
+
+Hamilton \cite{hamilton1989} develops a Markov-switching approach to the business cycle, allowing a latent state to govern evolving time-series dynamics. The present analysis differs fundamentally: a static GMM groups multivariate observations according to their density, without estimating a transition process. The clusters should therefore be understood as empirical macroeconomic configurations, not estimated structural Markov states. Stock and Watson \cite{stock2002} demonstrate the potential of principal-component predictors in forecasting with many correlated economic series. Here PCA is used to separate correlated policy, activity and labour-market dimensions and limit clustering complexity. The application follows standard unsupervised and supervised-learning principles \cite{islp}.
+
+Estrella and Mishkin \cite{estrella1998} document the usefulness of financial indicators, especially the yield spread, for predicting U.S. recessions. Wright \cite{wright2006} studies probit specifications incorporating the yield curve and federal funds rate. These papers motivate the rate-based benchmark. Our logistic model predicts any new coded onset within a forward window, rather than replicating their specifications. Puglia and Tucker \cite{puglia2020} compare several machine-learning classifiers with probit models and document validation-induced reversals in model rankings. This motivates chronological comparisons against simpler specifications.
+
+These motivations yield three empirical expectations. Interpretable clusters should differ in inflation, activity and rate levels, with recession months concentrated in contraction-oriented configurations. Soft regime membership may improve probabilistic forecasting relative to a linear model using raw macroeconomic inputs. Finally, if regimes contain information not adequately represented by rates, adding nonpolicy mixture probabilities should reduce probability losses relative to a term-spread and policy-rate benchmark. The final expectation is the main test.
+
+\section{Methodology applied}
+\subsection{Standardization and principal components}
+Let $x_t\in\RR^d$ denote the vector of macroeconomic predictors at month $t$. For each estimation sample, standardize variables of differing magnitudes and variability to form $z_{tj}=(x_{tj}-\bar x_j)/s_j$, using sample-specific means and standard deviations. PCA then decomposes the covariance matrix of the standardized observations. If $V_m$ contains eigenvectors associated with the $m$ largest eigenvalues, the reduced observation is
+\begin{equation}
+ u_t=V_m^\top z_t,
+ \qquad m=\min\left\{r:\frac{\sum_{j=1}^r\lambda_j}{\sum_{j=1}^d\lambda_j}\geq0.80\right\}.
+\end{equation}
+The retained components explain at least 80\% of standardized input variance. The dimension can adapt across windows. Variance need not align with recession risk, motivating comparison with uncompressed predictors.
+
+\subsection{Hard and soft regime representations}
+K-means partitions the observations into $K$ clusters by minimizing within-cluster squared Euclidean distances:
+\begin{equation}
+ \min_{\{c_t\},\{\mu_k\}}\sum_t\|u_t-\mu_{c_t}\|_2^2,\qquad c_t\in\{1,\ldots,K\}.
+\end{equation}
+The study compares $K=2,\ldots,6$ in original and PCA spaces using silhouette separation and cohesion.
+
+A GMM models the density as a weighted sum of Gaussian component densities,
+\begin{equation}
+ p(u_t)=\sum_{k=1}^K\pi_k\phi(u_t;\mu_k,\Sigma_k),\qquad
+ q_{tk}=\frac{\pi_k\phi(u_t;\mu_k,\Sigma_k)}
+ {\sum_{j=1}^K\pi_j\phi(u_t;\mu_j,\Sigma_j)}.
+\end{equation}
+Here $\pi_k\geq0$, $\sum_k\pi_k=1$, and $q_{tk}$ is the posterior probability of component membership under the estimated mixture. Parameters are fitted via expectation maximization. Soft membership describes proximity to alternative regimes. Descriptive GMMs use full covariance and Bayesian information criterion (BIC) within each feature space; stability across seeds is assessed by adjusted Rand index.
+
+Forecasting uses diagonal covariance and fixed $K=4$ in principal recession comparisons to limit estimation complexity and search. A supervised classifier maps membership probabilities to forward outcomes; full-sample descriptive estimates never enter forecasts.
+
+\subsection{Recession-onset probabilities}
+Let $R_t$ be the binary monthly USREC indicator and let $O_t=\ind(R_t=1,R_{t-1}=0)$ denote a coded transition into recession. For horizon $h\in\{6,12\}$, the main target is
+\begin{equation}
+ y_{t,h}=\ind\left(\sum_{j=1}^h O_{t+j}>0\right).
+\end{equation}
+This measures new onset, not recession status at $t+h$. The main comparisons include all eligible origins, including recession months; earlier expansion-only screening has a different target and is not pooled.
+
+At forecast origin $t$, information is lagged by one month. Logistic regression uses an intercept and feature representation $f_t$, yielding
+\begin{equation}
+ \widehat p_{t,h}=\frac1{1+\exp[-(\widehat\alpha_{t,h}+\widehat\beta_{t,h}^{\top}f_t)]}.
+\end{equation}
+Coefficients are estimated with L2 regularization ($C=1$ in the principal comparisons). Models include the advancing historical frequency of positive labels, a yield-spread logit, a logit on the raw macroeconomic variables, and logits using hard k-means assignments or soft GMM probabilities. The extended feature exercise also considers elastic-net logistic regression and random forests, tuned against a pre-1990 chronological validation sample.
+
+Static regime representations use the current posterior vector $q_t$, where the subscript refers to lagged information available at origin $t$. Dynamic representations test for state changes using $q_t-q_{t-1}$ and $q_t-q_{t-3}$. The three posterior vectors are computed under the \emph{same} fitted GMM, preventing artificial changes arising from arbitrary permutations of component labels between refits. The extended-state specification also includes normalized posterior entropy and capped duration of the dominant component:
+\[
+ H_t=-\frac{\sum_k q_{tk}\log q_{tk}}{\log K}.
+\]
+Duration is capped at twelve months and reset across missing observations. These are features, not a Markov transition model.
+
+\subsection{Incremental value beyond rates}
+The central experiment separates directly observed rate predictors from regime formation. Define $b_t$ as the ten-year minus three-month spread and effective federal funds rate. Let $q_t^{(-r)}$ be the posterior vector from a GMM fitted with only inflation, unemployment, industrial-production growth, the three-month change in unemployment, and three-month annualized industrial-production growth. The principal comparison is
+\begin{align}
+ \logit(p^B_{t,h})&=a_h+\gamma_h^\top b_t,\\
+ \logit(p^A_{t,h})&=a'_h+\gamma_h'{}^\top b_t+\delta_h^\top q_t^{(-r)}.
+ \label{eq:incremental}
+\end{align}
+Both models are estimated recursively on matched observations. Alternatives add dynamic posteriors or strengthen the benchmark with raw momentum. Excluding rates prevents their direct reuse, not economic correlation; this is a predictive, not causal, comparison.
+
+\subsection{Evaluation and uncertainty}
+For probability predictions $\widehat p_t$ and realized binary labels $y_t$, Brier score and logarithmic loss are defined by
+\begin{align}
+ \mathrm{BS}&=N^{-1}\sum_{t=1}^N(\widehat p_t-y_t)^2,\\
+ \mathrm{LL}&=-N^{-1}\sum_{t=1}^N[y_t\log\widehat p_t+(1-y_t)\log(1-\widehat p_t)].
+\end{align}
+These proper scores reward accurate probabilities \cite{gneiting2007}. ROC-AUC measures ranking, and average precision (AP) summarizes precision over recall, useful for rare outcomes. Fixed 10\% and 20\% warning thresholds illustrate missed-event and false-alarm trade-offs.
+
+For model pair $B,A$, define the monthly loss differential $d_t=\ell(y_t,\widehat p^B_t)-\ell(y_t,\widehat p^A_t)$. A positive mean $\bar d$ is a gain for the alternative. Overlapping labels and estimation windows induce serial dependence. Paired circular-block resampling of saved loss differentials uses 5,000 draws and primary block length $2h$. Sensitivity lengths of 6, 12, 24 and 36 months and Bartlett-weighted autocovariance intervals offer additional checks. Percentile intervals are marginal and conditional on fitted forecasts, not adjusted for model selection.
+
+\subsection{Activity volatility}
+Let $g_t=100\log(IP_t/IP_{t-1})$. Future activity volatility is measured as the annualized population standard deviation of monthly industrial-production growth over the next $h$ months:
+\begin{equation}
+ v_{t,h}=\sqrt{12}\left(\frac1h\sum_{j=1}^h(g_{t+j}-\bar g_{t,h})^2\right)^{1/2},
+\end{equation}
+where $\bar g_{t,h}=h^{-1}\sum_{j=1}^h g_{t+j}$.
+Comparators include historical mean, persistence, volatility autoregression and ridge regressions with raw and regime features. Ridge penalty is 1; negative forecasts are clipped to zero. RMSE and MAE emphasize large and typical errors, respectively. The target is real-activity, not financial volatility.
+
+\newpage
+\section{Data set: sources and preparation}
+\subsection{Baseline panel}
+The original panel consists of monthly U.S. series from Federal Reserve Economic Data (FRED) \cite{fred}. January 1970--December 2025 provides 672 calendar months, with earlier observations initializing transformations. Inflation is year-on-year consumer price index growth (CPIAUCSL), unemployment is the civilian unemployment rate (UNRATE), economic activity is year-on-year industrial-production growth (INDPRO), and the policy rate is the effective federal funds rate (FEDFUNDS). The main spread is the ten-year Treasury constant-maturity rate (GS10) less the three-month Treasury bill rate (TB3MS). This permits a consistent long sample; the bill has a different quotation convention from the constant-maturity yield. A ten-year minus two-year alternative (T10Y2Y) is considered in earlier robustness work.
+
+Year-on-year growth of a positive index $X_t$ is $100(X_t/X_{t-12}-1)$, measured in percent; rates are percent, and differences between rates are percentage points. Monthly growth for volatility uses log differences. USREC encodes retrospective business-cycle chronology from the NBER \cite{nber}; it is used only for target construction and descriptive validation. Series are aligned on a regular calendar, duplicates and invalid observations checked, and missing values preserved instead of interpolated. The date index is retained before constructing shifts. There are 671 complete baseline months: October 2025 lacks CPI and unemployment observations in this extraction. Incomplete feature rows are excluded from fitting; forward labels require the entire future window to be observable.
+
+\subsection{Feature expansion and coverage}
+Three nested sets permit an explicit comparison of data breadth:
+\begin{itemize}
+\item \textbf{Original five:} inflation, unemployment, industrial-production growth, federal funds rate and term spread.
+\item \textbf{Momentum eight:} the original variables plus three-month changes in unemployment and the policy rate, and three-month annualized industrial-production growth.
+\item \textbf{Macro-financial ten:} the momentum set plus year-on-year nonfarm payroll employment growth (BLS series CES0000000001) \cite{bls} and the Chicago Fed National Financial Conditions Index (NFCI) \cite{nfci}.
+\end{itemize}
+A rising unemployment rate can have different implications from the same rate during recovery; payrolls broaden labour-market information, while NFCI captures credit, leverage and financial risk. The weekly NFCI is aggregated into monthly averages requiring scheduled observations to be present. Its first complete month is February 1971; payroll growth and NFCI have 672 and 659 valid months respectively. Housing starts, permits and initial claims were considered but were not successfully available. An ex-post real-rate proxy is also excluded. Forecast models use common complete dates across the ten-variable panel even when using fewer indicators. Dynamic models also require prior calendar observations.
+
+\subsection{Data vintage and forecast timing}
+The stored observations are latest-vintage values, not release-time vintages. One-month predictor delays approximate rather than replicate publication calendars. NBER recession dates are retrospective; the label-maturation rule does not replicate official announcement timing. Accordingly, the analysis is \emph{pseudo-out-of-sample}, not a literal real-time forecast.
+
+\section{Implementation}
+Python, pandas and NumPy implement monthly alignment and transformations, scikit-learn implements scaling, PCA, clustering and supervised models, and Matplotlib produces figures. The stage-specific scripts and saved audits separate data acquisition and preparation, exploratory analysis, descriptive clustering, initial recession and volatility forecasting, expanded features, dynamic signals, forecast uncertainty, case studies and the incremental experiment. Manuscript tables are generated directly from their saved CSV outputs. Stages 10--14 record the expanded input hash and scikit-learn version (1.10.0).
+
+Principal forecast evaluation begins in January 1990, leaving approximately twenty years for initial estimation. The last evaluated origins are June 2025 ($h=6$) and December 2024 ($h=12$). At each origin $t$:
+\begin{enumerate}
+\item Form the set of lagged input rows strictly before $t$ using the common feature mask. Estimate scaler, PCA and mixture or k-means on this set only.
+\item Transform eligible historical supervised rows and the predictor at the current origin; calculate dynamic differences under the same fitted mixture.
+\item Restrict supervised training to rows with matured outcomes, i.e., origin $s$ with $s+h\leq t-1$. Fit the horizon-specific classifier.
+\item Store $\widehat p_{t,h}$ without using $y_{t,h}$. Advance one calendar month and refit.
+\end{enumerate}
+The protocol prevents leakage from full-sample estimates or incomplete forward labels. Training and evaluation masks are matched in within-stage comparisons; saved chronology checks pass for Stages 10, 11 and 14. Stage 10 elastic-net and random-forest parameters are selected on a chronological validation split beginning in 1980 and ending before 1990, then held fixed. Four components, 80\% PCA and logistic regularization are fixed in the principal subsequent designs. The incremental exercise checks three and five components and a 240-month rolling window, preserving evaluation dates rather than selecting the best observed setting.
+
+There are 426 six-month origins with 24 positives (5.6\%) and 420 twelve-month origins with 43 positives (10.2\%), but only four distinct coded onsets: August 1990, April 2001, January 2008 and March 2020. These USREC transitions are not NBER peak or announcement dates. Repeated positives preceding one contraction are dependent; an always-negative classifier has high accuracy but is economically unhelpful. Feature and dynamic extensions were developed after earlier evaluations. Although predictions use only past observations under the stated chronology, this shared evaluation period is not an untouched confirmatory holdout for the entire evolving study.
+
+\section{Results}
+\subsection{Economic interpretation of regimes}
+The first three principal components explain 40.28\%, 28.19\% and 19.93\% of standardized variance, respectively, or 88.39\% cumulatively. The first is strongly associated with inflation and the policy rate and negatively with the yield spread; the second is primarily associated with unemployment; the third loads strongly on industrial-production growth. The signs of PCA axes are conventional, and the components are linear summaries rather than independently identified structural shocks.
+
+For descriptive k-means candidates, the six-cluster PCA solution achieves the highest explored silhouette (0.361), compared with 0.298 for six clusters in standardized original space. Both raw-space and PCA-space GMMs choose six components by BIC within the explored grid, which ends at six. The PCA GMM's adjusted Rand index across seeds is approximately 0.649, demonstrating that model-based assignments are not completely stable. Hence neither the number of clusters nor the precise classification should be regarded as a unique economic truth.
+
+\input{tables/regimes}
+
+Table~\ref{tab:regimes} reveals meaningful contrasts. Inflationary tightening has average inflation of 10.73\%, a federal funds rate of 12.64\%, and a negative term spread. Inflationary contraction combines 7.98\% inflation with negative industrial-production growth and elevated unemployment, consistent with a stagflationary environment. Low-inflation contraction instead records output growth of $-10.60$\%, unemployment of 9.25\% and a near-zero policy rate. These two contraction groups have recession shares near one-half. Strong growth exhibits average production growth of 6.69\% and a recession share of just 3.7\%. The remaining clusters distinguish normal from accommodative conditions.
+
+Adjacent months share the six-cluster label in 628 of 669 eligible pairs (93.9\%), consistent with macroeconomic persistence and overlapping year-on-year transformations. This is descriptive, not a fitted transition mechanism. The distinct profiles support the first expectation, although cluster size imbalance and imperfect GMM stability qualify interpretation.
+
+\subsection{Feature expansion and regime dynamics}
+\input{tables/features}
+\input{tables/main}
+Table~\ref{tab:features} evaluates static mixture forecasts on the common Stage 10 sample. Expanding the original five inputs to eight momentum indicators lowers twelve-month Brier loss from 0.0816 to 0.0766 and increases AUC from 0.803 to 0.862. The six-month Brier score, however, rises slightly and AP falls. The ten-variable macro-financial set yields Brier scores of 0.0522 and 0.0873, worse at both horizons than the original five and momentum eight. More inputs do not monotonically improve forecasting: they can emphasize variation unrelated to the target or increase parameter uncertainty.
+
+The momentum set is examined more closely in Stage 11. Table~\ref{tab:main} presents the principal matched comparisons. At six months, the extended dynamic-state model achieves the lowest reported Brier score among these models (0.0481), with AUC 0.8713. This is an 18.3\% reduction in Brier loss compared with the yield-spread logit (0.0589). At twelve months, the static GMM's score is 0.0766, a reduction of 19.3\% relative to the yield benchmark (0.0949); the static and dynamic scores are effectively indistinguishable. The yield benchmark has higher twelve-month AUC (0.8797 versus 0.8618), whereas the static mixture has higher AP (0.3453 versus 0.3078).
+
+At six months historical frequency beats the spread and raw macro logit in Brier loss: conservative forecasts can achieve low probability error despite poor ranking. The raw momentum logit performs worse than the static mixture at both horizons, suggesting potential nonlinear compression benefits, but not establishing incremental value beyond rates.
+
+\subsection{Uncertainty and episode diagnostics}
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.99\linewidth]{figures/fig06_uncertainty.pdf}
+\caption{Paired uncertainty estimates for selected recession model comparisons. Positive gains represent reductions in Brier loss; intervals use primary circular-block lengths.}
+\label{fig:uncertainty}
+\end{figure}
+Figure~\ref{fig:uncertainty} reports paired loss gains and uncertainty. Relative to historical frequency, the static momentum mixture's Brier improvements are 0.00449 at six months (95\% interval $[0.00106,0.00829]$) and 0.02053 at twelve months ($[0.00425,0.03585]$). Relative to the yield-spread logit, gains of 0.00919 and 0.01831 have intervals $[-0.00408,0.02636]$ and $[-0.02003,0.07329]$, both spanning zero. Dynamic relative to static improvements of approximately 0.00049 and 0.00002 also have intervals spanning zero. Evidence of advantage over historical frequency does not establish superiority over the yield curve. Uncertainty is especially wide at twelve months.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig05_case_studies_12m.pdf}
+\caption{Twelve-month forecast paths around the four coded evaluation-period recession onsets. The 20\% line is a fixed illustrative warning threshold. The 1990 episode is left-censored by the evaluation start.}
+\label{fig:episodes}
+\end{figure}
+Event-level diagnosis provides an economic interpretation of the scores. At a fixed 20\% twelve-month warning threshold, the static mixture identifies all four coded onsets within their preceding windows, as does the yield model. The mixture produces 106 warning months, 37 of which are true positives (precision 34.9\%, recall 86.0\%). The spread produces 116 warnings, 38 true positives (precision 32.8\%, recall 88.4\%). The corresponding false-positive counts are 69 and 78. Figure~\ref{fig:episodes} shows that warnings vary substantially across events. The mixture first warns eight months before the 2001 onset, twelve before 2008, and eleven before 2020. As only seven evaluation origins are present in the first twelve-month warning window, the observed lead for 1990 cannot establish the earliest possible warning.
+
+At six months and the same threshold, the static mixture issues no warnings; the extended-state model detects only one of four episodes. The six-month task has a substantially lower positive rate. Lowering the threshold to 10\% gives the extended-state model warnings before all four episodes, but at the cost of 72 false-positive months among 91 warnings. This makes threshold selection consequential. A pre-2020 warning cannot be interpreted as foresight of the pandemic itself. Removing individual warning windows and varying block lengths examine dependence on particular episodes without creating independent observations.
+
+\subsection{Do regimes add information beyond rates?}
+\input{tables/incremental}
+\input{tables/robust}
+Table~\ref{tab:incremental} compares stand-alone nonpolicy mixtures with their incremental contribution to the rate benchmark in \eqref{eq:incremental}. The nonpolicy mixture has AUC of only 0.428 and 0.466 despite Brier scores (0.0547 and 0.0970) near the frequency reference. Excluding rates substantially weakens ranking.
+
+The static augmented rate model has Brier scores of 0.0630 and 0.1013, exceeding benchmark scores of 0.0610 and 0.0992. The dynamic augmented model narrows the difference without yielding a Brier improvement. Adding a static mixture to the stronger momentum benchmark yields small positive gains (approximately 0.00057 and 0.00036); adding dynamic probabilities also yields gains, but the uncertainty intervals include zero. That benchmark shares real-activity momentum inputs with the mixture, so its test concerns an alternative nonlinear representation of available information rather than independent new information.
+
+Table~\ref{tab:robust} reports the incremental sensitivity grid: expanding four-component gains of $-0.00207$ and $-0.00212$ have intervals spanning zero. Rolling estimation changes the sign at six months only; three or five components do not give consistent gains. The three-component twelve-month interval is marginally below zero, but is a secondary unadjusted comparison, not conclusive evidence of harm. The main result is not robust evidence of additional forecast value.
+
+One interpretation is that the term spread and policy rate summarize forward-looking expectations and monetary conditions important in the original regimes. Removing rates also changes clustering geometry; the comparison neither identifies a causal rate effect nor proves independence from monetary policy. Under this design, the particular mixture does not deliver a stable incremental gain. This distinction between stand-alone and controlled forecasts is the paper's central finding.
+
+\subsection{Secondary analysis: industrial-production volatility}
+\input{tables/volatility}
+Table~\ref{tab:volatility} shows that predicting future real-activity volatility is more challenging for regime representations. The volatility autoregression achieves RMSE of 2.561 and 2.589 at six and twelve months, lower than the historical mean (2.598 and 2.620). Adding GMM probabilities to the macro-and-past-volatility model increases RMSE at both horizons, from 2.665 to 2.673 and from 2.726 to 2.763. K-means-only forecasts have lower MAE than the volatility autoregression but higher RMSE, indicating a trade-off between typical and extreme misses. The COVID-era output collapse is especially influential in squared-error evaluation. Re-scoring forecasts after excluding windows overlapping March--May 2020 reduces error magnitudes substantially, but the volatility autoregression retains lower RMSE than the GMM-only model. This check is a conditional sensitivity analysis, not a claim that exceptional observations should be deleted.
+
+Clustering levels and growth rates separates prevailing states rather than the magnitude of unforeseen shocks. Volatility is a second-moment outcome; the predominantly first-moment predictors may not adequately represent it.
+
+\section{Conclusion}
+Unsupervised learning identifies distinct U.S. macroeconomic configurations over 1970--2025. Soft mixture probabilities fitted recursively produce lower observed Brier loss than some conventional models, particularly at twelve months. However, the comparison with the yield-spread benchmark remains uncertain once overlapping forecast windows are taken into account. The central incremental test is more restrictive: augmenting a spread and policy-rate benchmark with nonpolicy mixture probabilities yields no stable improvement. Dynamic features and expanded financial data do not consistently help, and volatility forecasts are generally inferior to a simple autoregression under RMSE. Regimes offer a useful analytical language without necessarily providing a superior prediction tool.
+
+Generalization is limited by just four independent evaluation-period onsets, overlapping labels, approximate bootstrap intervals, revised observations, retrospective labels, shifts in monetary policy institutions and iterative model development on the same evaluation period. The results are exploratory rather than a pre-specified confirmation. Future work could test the same incremental specification on a genuinely unseen period using release vintages, publication calendars and more independent recession episodes, using consistent data definitions. Markov-switching or time-varying transition models could also be compared against the static mixture. Such work should prioritize new information and defensible validation over expanding the number of algorithms. In this sample, economically meaningful regimes can be identified, but there is limited evidence that their probabilities improve forecasts beyond established rate indicators.
+
+\newpage
+\appendix
+\section{Declaration of Tools and AI Assistance}
+The analysis was conducted in Python using stage-specific scripts. Data processing and predictive modelling were implemented using pandas, NumPy and scikit-learn, with Matplotlib used for visualisation. Data sources are documented in Section~4. The report was prepared in \LaTeX\ using the official SIAM article class and bibliography style, distributed unmodified with the original SIAM distribution archive and its licence notices.
+
+ChatGPT (OpenAI) was used in a supporting role to assist with revising code, debugging and methodological clarification. Assistance also included improving code organisation and readability, adding explanatory comments, checking numerical outputs and consistency across results, preparing initial code drafts, identifying relevant literature, and drafting and editing the report.
+
+AI-assisted contributions are identified in the relevant stage scripts. The author ran the empirical analyses, reviewed the research design, model evaluation and interpretation, and takes responsibility for the submitted work.
+
+\bibliographystyle{siamplain}
+\bibliography{paper_references}
+\end{document}

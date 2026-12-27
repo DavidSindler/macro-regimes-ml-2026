@@ -1,0 +1,21 @@
+\begin{table}[tbp]
+\caption{Industrial-production volatility forecasts (annualized percentage points).}
+\label{tab:volatility}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Model & RMSE (6) & MAE (6) & RMSE (12) & MAE (12) \\
+\midrule
+Historical mean & 2.598 & 1.011 & 2.620 & 1.128 \\
+Volatility AR & 2.561 & 0.978 & 2.589 & 1.058 \\
+K-means only & 2.604 & 0.945 & 2.627 & 1.014 \\
+GMM only & 2.630 & 1.002 & 2.667 & 1.128 \\
+Macro + past volatility & 2.665 & 1.069 & 2.726 & 1.233 \\
+Macro + volatility + k-means & 2.672 & 1.081 & 2.719 & 1.232 \\
+Macro + volatility + GMM & 2.673 & 1.071 & 2.763 & 1.264 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.97\linewidth}{\footnotesize Models are compared on the same calendar forecast dates within each horizon. Lower scores are better.}
+\end{table}

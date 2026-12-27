@@ -1,0 +1,12 @@
+# Normalize source code, but preserve frozen data/results byte-for-byte, including
+# any original provider-specific line endings; hashes are used in forecast audits.
+* text=auto eol=lf
+data/raw/** -text !eol
+data/raw_expanded/** -text !eol
+data/processed/** -text !eol
+output/** -text !eol
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary

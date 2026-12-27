@@ -1,0 +1,34 @@
+{
+  "provider": "U.S. Bureau of Labor Statistics",
+  "page": "https://data.bls.gov/timeseries/CES0000000001",
+  "terms": "https://www.bls.gov/opub/copyright-information.htm",
+  "frequency": "monthly",
+  "unit": "thousands, SA",
+  "id": "CES0000000001",
+  "series": "payroll",
+  "method": "automatic_original_provider",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+  "input_file": "snapshots/payroll.csv",
+  "sha256": "435d63713ebf891d4abfb4bece0a17c2e5973a546f61a0f98d7eba2b732dfe29",
+  "retrieved_utc": "2026-12-25T19:22:25.462268+00:00",
+  "provider_payloads": [
+    "bls_payroll_1954_1963.json",
+    "bls_payroll_1964_1973.json",
+    "bls_payroll_1974_1983.json",
+    "bls_payroll_1984_1993.json",
+    "bls_payroll_1994_2003.json",
+    "bls_payroll_2004_2013.json",
+    "bls_payroll_2014_2023.json",
+    "bls_payroll_2024_2025.json"
+  ],
+  "payload_sha256": {
+    "bls_payroll_1954_1963.json": "20bb898cb7680c372b224b283c7c5a6595614418b42b9803d0522cc6b5a5c3a2",
+    "bls_payroll_1964_1973.json": "0b6e7d2d357e639a796a58accb0182732025a2ee180da94389c9bb8d40eeec4b",
+    "bls_payroll_1974_1983.json": "71e9fb679c2ac34522fca189bb5a5c75dd9138d37f48fc52c801e11a5e71ceee",
+    "bls_payroll_1984_1993.json": "d47c53407bacb3944d4410c289b3e4aefba5ef5ada73e34a44275889bca44471",
+    "bls_payroll_1994_2003.json": "e7aebadb4eab63dc5d7f2d4c987ee193ab3b8610763ca80ef6577e6d8c6d2ee4",
+    "bls_payroll_2004_2013.json": "6a9a406772302196d77ee309a456bbe7bcbc600c597bd7c99a459b0637d181e5",
+    "bls_payroll_2014_2023.json": "d55d226a90d77f54fa4463ec8ee9ada90e4d45bf80e84d56ae7246cd9c2c1d5a",
+    "bls_payroll_2024_2025.json": "59be291a8649a8d4ab6853cb67dc1bdd4cffc84114a363cc66caaeb97ec0653a"
+  }
+}

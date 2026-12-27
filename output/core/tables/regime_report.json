@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "model": "kmeans_pca_k6",
+      "adjacent_pairs": 669,
+      "switches": 41,
+      "persistence": 0.9387144992526159
+    },
+    {
+      "model": "kmeans_pca_k4",
+      "adjacent_pairs": 669,
+      "switches": 28,
+      "persistence": 0.9581464872944694
+    },
+    {
+      "model": "kmeans_raw_k6",
+      "adjacent_pairs": 669,
+      "switches": 42,
+      "persistence": 0.9372197309417041
+    },
+    {
+      "model": "gmm_raw_k6",
+      "adjacent_pairs": 669,
+      "switches": 32,
+      "persistence": 0.9521674140508222
+    },
+    {
+      "model": "gmm_pca_k6",
+      "adjacent_pairs": 669,
+      "switches": 48,
+      "persistence": 0.9282511210762332
+    }
+  ],
+  "main_model": "kmeans_pca_k6",
+  "labels": {
+    "0": "Normal conditions",
+    "1": "Inflationary tightening",
+    "2": "Inflationary contraction",
+    "3": "Accommodative conditions",
+    "4": "Low-inflation contraction",
+    "5": "Strong growth"
+  },
+  "note": "Labels based on uploaded stage 04 profiles; verify after any refit. Missing months break spells and transitions. Full-sample descriptive only."
+}

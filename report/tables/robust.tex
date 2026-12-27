@@ -1,0 +1,18 @@
+\begin{table}[tbp]
+\caption{Paired Brier gains from adding nonpolicy mixture probabilities to rate benchmark.}
+\label{tab:robust}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Design & $\Delta$ (6) & 95\% interval (6) & $\Delta$ (12) & 95\% interval (12) \\
+\midrule
+Expanding, 4 & -0.00207 & [-0.00664, 0.00142] & -0.00212 & [-0.00829, 0.00386] \\
+Rolling 20 years, 4 & 0.00122 & [-0.00141, 0.00513] & -0.00755 & [-0.02140, 0.00450] \\
+Expanding, 3 & -0.00264 & [-0.00704, 0.00069] & -0.00640 & [-0.01406, -0.00001] \\
+Expanding, 5 & -0.00217 & [-0.00663, 0.00104] & -0.00360 & [-0.01250, 0.00367] \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.97\linewidth}{\footnotesize Positive gain means lower Brier loss with the GMM. Circular blocks of length twice the horizon, 5,000 draws; marginal intervals conditional on the fitted forecasts.}
+\end{table}

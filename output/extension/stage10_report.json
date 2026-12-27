@@ -1,0 +1,63 @@
+{
+  "smoke_test": false,
+  "input_sha256": "8570bc2245dcadf5e59cecdb8a8d23bc1c5384a2820349309a28105f3c21dabe",
+  "feature_sets": {
+    "original_5": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread"
+    ],
+    "momentum_8": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread",
+      "unemployment_change_3m",
+      "fed_funds_change_3m",
+      "ip_growth_3m_ann"
+    ],
+    "macro_financial_10": [
+      "inflation_yoy",
+      "unemployment",
+      "industrial_production_yoy",
+      "fed_funds_rate",
+      "yield_spread",
+      "unemployment_change_3m",
+      "fed_funds_change_3m",
+      "ip_growth_3m_ann",
+      "payroll_growth_yoy",
+      "nfci"
+    ]
+  },
+  "forecast_start": "1990-01-01",
+  "validation_start": "1980-01-01",
+  "predictor_lag_months": 1,
+  "target": "Any onset in t+1,...,t+h; all origins, not expansion-conditional",
+  "forecast_counts": {
+    "6": 426,
+    "12": 420
+  },
+  "kmeans_and_gmm_clusters": 4,
+  "pca_variance_threshold": 0.8,
+  "fixed_logistic_C": 1,
+  "sklearn_version": "1.10.0",
+  "regularization_api": "alpha=1/C when supported; otherwise original C grid",
+  "tuning": "Pre-1990 fixed chronological training/validation split (1980+ validation); Brier selection of Elastic Net and random forest; parameters fixed throughout 1990+ evaluation.",
+  "matched_samples": true,
+  "chronological_checks_passed": true,
+  "seconds": 328.7,
+  "limitations": [
+    "Latest-vintage inputs and retrospective NBER dates: pseudo-out-of-sample.",
+    "One-month release-lag approximation, not release-specific.",
+    "Only four post-1990 independent episodes; overlapping forecast windows.",
+    "New extension informed by previously observed results: exploratory, not untouched confirmation.",
+    "Four clusters, 80% PCA and logistic C fixed to limit search; no test-tuning.",
+    "Regime features are fitted inside each forecast origin, no full-sample labels.",
+    "NFCI incorporates revised data and an estimated historical index.",
+    "Stage 10 all-origin target differs from expansion-conditional Stage 06."
+  ],
+  "note": "Include data-use clearance and AI assistance in final documentation. Smoke outputs are never research evidence."
+}

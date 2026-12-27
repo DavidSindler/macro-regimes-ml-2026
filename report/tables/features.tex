@@ -1,0 +1,17 @@
+\begin{table}[tbp]
+\caption{Static mixture forecasts under alternative input sets (Stage 10).}
+\label{tab:features}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Inputs & BS (6) & AUC (6) & AP (6) & BS (12) & AUC (12) & AP (12) \\
+\midrule
+Original 5 & 0.0484 & 0.8123 & 0.2716 & 0.0816 & 0.8028 & 0.3340 \\
+Momentum 8 & 0.0497 & 0.8301 & 0.1417 & 0.0766 & 0.8621 & 0.3457 \\
+Macro-financial 10 & 0.0522 & 0.7415 & 0.1029 & 0.0873 & 0.7947 & 0.2102 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.97\linewidth}{\footnotesize All three feature sets are evaluated on identical dates; Stage 10 differs slightly from the dynamic-stage training mask.}
+\end{table}
